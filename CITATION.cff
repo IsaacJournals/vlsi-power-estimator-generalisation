@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these result tables, please cite the paper and this release."
 title: "Generalisation of machine learning power estimators for digital circuits: code and result tables"
 version: 1.0.0
+doi: 10.5281/zenodo.25224334
 license: MIT
 repository-code: "https://github.com/IsaacJournals/vlsi-power-estimator-generalisation"
 authors:

@@ -61,4 +61,4 @@ Code and result tables: MIT licence (see `LICENSE`). Benchmark circuits, cell li
 
 ## Citation
 
-Please cite the paper. The archived release of this repository has a DOI on Zenodo; see `CITATION.cff`.
+Please cite the paper and the archived release: E. Poovannan and R. Augustian Isaac, *Generalisation of machine learning power estimators for digital circuits: code and result tables*, v1.0.0, Zenodo, https://doi.org/10.5281/zenodo.25224334 (all versions: https://doi.org/10.5281/zenodo.25224333).
