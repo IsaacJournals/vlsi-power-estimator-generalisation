@@ -1,0 +1,83 @@
+{
+ "key": "nangate45__opencores__vga_lcd",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "vga_lcd",
+ "status": "ok",
+ "msg": "",
+ "top": "vga_enh_top",
+ "n_pre_cells": 39396,
+ "t_pre": 14.7,
+ "n_ff": 17078,
+ "ff_expected": null,
+ "t_map": 60.4,
+ "clock_port": "wb_clk_i",
+ "clock_ports": [
+  "wb_clk_i",
+  "clk_p_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00708,
+    "switching": 0.000363,
+    "leakage": 0.00135,
+    "total": 0.0088
+   },
+   "Combinational": {
+    "internal": 0.0904,
+    "switching": 0.000472,
+    "leakage": 0.00129,
+    "total": 0.0922
+   },
+   "Total": {
+    "internal": 0.0975,
+    "switching": 0.000835,
+    "leakage": 0.00264,
+    "total": 0.101
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00788,
+    "switching": 0.000727,
+    "leakage": 0.00135,
+    "total": 0.00996
+   },
+   "Combinational": {
+    "internal": 0.181,
+    "switching": 0.000943,
+    "leakage": 0.00129,
+    "total": 0.183
+   },
+   "Total": {
+    "internal": 0.189,
+    "switching": 0.00167,
+    "leakage": 0.00264,
+    "total": 0.193
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00947,
+    "switching": 0.00145,
+    "leakage": 0.00135,
+    "total": 0.0123
+   },
+   "Combinational": {
+    "internal": 0.362,
+    "switching": 0.00189,
+    "leakage": 0.00129,
+    "total": 0.365
+   },
+   "Total": {
+    "internal": 0.371,
+    "switching": 0.00334,
+    "leakage": 0.00264,
+    "total": 0.377
+   }
+  }
+ },
+ "t_sta": 45.4,
+ "seconds": 121.4
+}

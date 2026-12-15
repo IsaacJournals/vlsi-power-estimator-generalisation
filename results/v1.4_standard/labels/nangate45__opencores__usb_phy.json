@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__opencores__usb_phy",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "usb_phy",
+ "status": "ok",
+ "msg": "",
+ "top": "usb_phy",
+ "n_pre_cells": 507,
+ "t_pre": 0.8,
+ "n_ff": 98,
+ "ff_expected": null,
+ "t_map": 1.4,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 5.29e-05,
+    "switching": 2.26e-06,
+    "leakage": 7.75e-06,
+    "total": 6.29e-05
+   },
+   "Combinational": {
+    "internal": 3.57e-06,
+    "switching": 2.95e-06,
+    "leakage": 6.84e-06,
+    "total": 1.34e-05
+   },
+   "Total": {
+    "internal": 5.65e-05,
+    "switching": 5.21e-06,
+    "leakage": 1.46e-05,
+    "total": 7.63e-05
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 5.81e-05,
+    "switching": 4.52e-06,
+    "leakage": 7.75e-06,
+    "total": 7.04e-05
+   },
+   "Combinational": {
+    "internal": 7.14e-06,
+    "switching": 5.9e-06,
+    "leakage": 6.84e-06,
+    "total": 1.99e-05
+   },
+   "Total": {
+    "internal": 6.52e-05,
+    "switching": 1.04e-05,
+    "leakage": 1.46e-05,
+    "total": 9.03e-05
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 6.85e-05,
+    "switching": 9.05e-06,
+    "leakage": 7.75e-06,
+    "total": 8.53e-05
+   },
+   "Combinational": {
+    "internal": 1.43e-05,
+    "switching": 1.18e-05,
+    "leakage": 6.84e-06,
+    "total": 3.29e-05
+   },
+   "Total": {
+    "internal": 8.28e-05,
+    "switching": 2.08e-05,
+    "leakage": 1.46e-05,
+    "total": 0.000118
+   }
+  }
+ },
+ "t_sta": 1.4,
+ "seconds": 3.6
+}

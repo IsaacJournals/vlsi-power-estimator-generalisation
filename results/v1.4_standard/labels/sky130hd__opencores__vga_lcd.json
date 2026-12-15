@@ -1,0 +1,83 @@
+{
+ "key": "sky130hd__opencores__vga_lcd",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "vga_lcd",
+ "status": "ok",
+ "msg": "",
+ "top": "vga_enh_top",
+ "n_pre_cells": 39396,
+ "t_pre": 0.4,
+ "n_ff": 17078,
+ "ff_expected": null,
+ "t_map": 75.8,
+ "clock_port": "wb_clk_i",
+ "clock_ports": [
+  "wb_clk_i",
+  "clk_p_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.0714,
+    "switching": 0.00122,
+    "leakage": 1.44e-07,
+    "total": 0.0726
+   },
+   "Combinational": {
+    "internal": 0.0122,
+    "switching": 0.00128,
+    "leakage": 9.66e-08,
+    "total": 0.0135
+   },
+   "Total": {
+    "internal": 0.0836,
+    "switching": 0.0025,
+    "leakage": 2.41e-07,
+    "total": 0.0861
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.0733,
+    "switching": 0.00245,
+    "leakage": 1.44e-07,
+    "total": 0.0758
+   },
+   "Combinational": {
+    "internal": 0.0244,
+    "switching": 0.00255,
+    "leakage": 9.66e-08,
+    "total": 0.0269
+   },
+   "Total": {
+    "internal": 0.0977,
+    "switching": 0.005,
+    "leakage": 2.41e-07,
+    "total": 0.103
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0771,
+    "switching": 0.00489,
+    "leakage": 1.44e-07,
+    "total": 0.082
+   },
+   "Combinational": {
+    "internal": 0.0487,
+    "switching": 0.00511,
+    "leakage": 9.66e-08,
+    "total": 0.0538
+   },
+   "Total": {
+    "internal": 0.126,
+    "switching": 0.01,
+    "leakage": 2.41e-07,
+    "total": 0.136
+   }
+  }
+ },
+ "t_sta": 42.1,
+ "seconds": 119.4
+}

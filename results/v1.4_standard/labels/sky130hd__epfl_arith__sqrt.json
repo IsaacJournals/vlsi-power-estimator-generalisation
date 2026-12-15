@@ -1,0 +1,77 @@
+{
+ "key": "sky130hd__epfl_arith__sqrt",
+ "lib": "sky130hd",
+ "family": "epfl_arith",
+ "name": "sqrt",
+ "status": "ok",
+ "msg": "",
+ "top": "top",
+ "n_pre_cells": 41042,
+ "t_pre": 0.3,
+ "t_map": 9.5,
+ "clock_port": null,
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 881000000.0,
+    "switching": 885000000.0,
+    "leakage": 2.08e-08,
+    "total": 1770000000.0
+   },
+   "Total": {
+    "internal": 881000000.0,
+    "switching": 885000000.0,
+    "leakage": 2.08e-08,
+    "total": 1770000000.0
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 1760000000.0,
+    "switching": 1770000000.0,
+    "leakage": 2.08e-08,
+    "total": 3530000000.0
+   },
+   "Total": {
+    "internal": 1760000000.0,
+    "switching": 1770000000.0,
+    "leakage": 2.08e-08,
+    "total": 3530000000.0
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 3520000000.0,
+    "switching": 3540000000.0,
+    "leakage": 2.08e-08,
+    "total": 7060000000.0
+   },
+   "Total": {
+    "internal": 3520000000.0,
+    "switching": 3540000000.0,
+    "leakage": 2.08e-08,
+    "total": 7060000000.0
+   }
+  }
+ },
+ "t_sta": 5.0,
+ "seconds": 14.9
+}

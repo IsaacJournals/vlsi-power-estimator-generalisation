@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__opencores__des_perf",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "des_perf",
+ "status": "ok",
+ "msg": "",
+ "top": "des",
+ "n_pre_cells": 12336,
+ "t_pre": 0.1,
+ "n_ff": 1984,
+ "ff_expected": null,
+ "t_map": 12.0,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00857,
+    "switching": 0.000336,
+    "leakage": 1.67e-08,
+    "total": 0.0089
+   },
+   "Combinational": {
+    "internal": 0.00264,
+    "switching": 0.00301,
+    "leakage": 2.37e-08,
+    "total": 0.00565
+   },
+   "Total": {
+    "internal": 0.0112,
+    "switching": 0.00334,
+    "leakage": 4.04e-08,
+    "total": 0.0145
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00905,
+    "switching": 0.000673,
+    "leakage": 1.67e-08,
+    "total": 0.00973
+   },
+   "Combinational": {
+    "internal": 0.00528,
+    "switching": 0.00602,
+    "leakage": 2.37e-08,
+    "total": 0.0113
+   },
+   "Total": {
+    "internal": 0.0143,
+    "switching": 0.00669,
+    "leakage": 4.04e-08,
+    "total": 0.021
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.01,
+    "switching": 0.00135,
+    "leakage": 1.67e-08,
+    "total": 0.0114
+   },
+   "Combinational": {
+    "internal": 0.0106,
+    "switching": 0.012,
+    "leakage": 2.37e-08,
+    "total": 0.0226
+   },
+   "Total": {
+    "internal": 0.0206,
+    "switching": 0.0134,
+    "leakage": 4.04e-08,
+    "total": 0.034
+   }
+  }
+ },
+ "t_sta": 10.8,
+ "seconds": 23.1
+}

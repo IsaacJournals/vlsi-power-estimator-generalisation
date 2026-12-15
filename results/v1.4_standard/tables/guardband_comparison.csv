@@ -1,0 +1,9 @@
+rule,coverage,mean_factor,median_factor
+conformal upper (constant),0.8842105263157894,2.3297022266453995,2.1247423276245785
+fixed margin = conformal upper (constant) median (2.12x),0.9368421052631579,2.1247423276245785,2.1247423276245785
+fixed margin needed for equal coverage to conformal upper (constant) (oracle),0.887719298245614,1.6875673684181716,1.6875673684181716
+"conformal upper (normalised, N4)",0.8771929824561403,2.3300837393111133,1.944629323004289
+"fixed margin = conformal upper (normalised, N4) median (1.94x)",0.9192982456140351,1.944629323004289,1.944629323004289
+"fixed margin needed for equal coverage to conformal upper (normalised, N4) (oracle)",0.8807017543859649,1.6739180325429086,1.6739180325429086
+fixed +30%,0.7298245614035088,1.3,1.3
+fixed +50%,0.8140350877192982,1.5,1.5

@@ -1,0 +1,9 @@
+{
+ "key": "nangate45__itc99__b19",
+ "lib": "nangate45",
+ "family": "itc99",
+ "name": "b19",
+ "status": "yosys_pre_fail",
+ "msg": "src0.v:7: ERROR: Duplicate module port `\\SUB_1487_37_U119'.\n",
+ "seconds": 3.1
+}

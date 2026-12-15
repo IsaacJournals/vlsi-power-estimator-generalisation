@@ -1,0 +1,18 @@
+{
+ "edges": [
+  {
+   "source": "/content/drive/MyDrive/P27/project_outputs_standard_v14/features/features_nangate45.csv",
+   "source_hash": "9fa7158dd4e3",
+   "target": "/content/drive/MyDrive/P27/project_outputs_standard_v14/predictions/predictions_nangate45_act0.1.csv",
+   "target_hash": "672cad2c6a69",
+   "relation": "features->predictions"
+  },
+  {
+   "source": "/content/drive/MyDrive/P27/project_outputs_standard_v14/predictions/predictions_nangate45_act0.1.csv",
+   "source_hash": "672cad2c6a69",
+   "target": "/content/drive/MyDrive/P27/project_outputs_standard_v14/tables/paired_tests.csv",
+   "target_hash": "e68427f57eba",
+   "relation": "predictions->H1 slot"
+  }
+ ]
+}

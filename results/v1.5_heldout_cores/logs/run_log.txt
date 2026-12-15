@@ -1,0 +1,70 @@
+[04:37:07] P27 ADD-ON v1.5 (on STANDARD v1.4 outputs /content/drive/MyDrive/P27/project_outputs_standard_v14) account=<run account>
+[04:37:10] benchmark rebuilt from v1.4 features: nangate45 95, sky130hd 93 circuits (matches v1.4)
+[04:37:14] 
+               model     MALE    MdAPE     MAPE   R2_log  Spearman  n
+          Ensemble-E 0.123807 0.242537 0.266094 0.970577  0.985173 95
+  PhysLibXGB@rtl+seq 0.130462 0.251342 0.298483 0.968378  0.981382 95
+         PhysXGB@rtl 0.133841 0.269664 0.320244 0.968469  0.980915 95
+         NNLS-energy 0.135744 0.195998 0.281397 0.956766  0.978727 95
+   PhysiPower-Hybrid 0.142377 0.243881 0.308250 0.961911  0.973886 95
+            XGB@post 0.144734 0.240818 0.371506 0.947777  0.981729 95
+           PriorOnly 0.148778 0.269160 0.435129 0.953727  0.971959 95
+        NNLS+XGB@rtl 0.149882 0.298799 0.386352 0.956200  0.977553 95
+PhysiPower-GNN@graph 0.152177 0.302040 0.310280 0.951777  0.970638 95
+             RF@post 0.155515 0.255217 0.453789 0.944827  0.973190 95
+      PhysLibXGB@rtl 0.157095 0.306771 0.375956 0.951513  0.967416 95
+        LibPriorOnly 0.230305 0.327019 0.792112 0.891244  0.925080 95
+[04:37:20] fetched darkriscv @ 09cd936333fd
+[04:37:23] fetched learnfpga @ f5ada24ae6cc
+[04:37:39] nangate45__riscv_heldout__femtorv32_quark: ok (11.7 s, 5741 gates)
+[04:37:41] nangate45__riscv_heldout__picorv32: ok (13.7 s, 9664 gates)
+[04:37:46] nangate45__riscv_heldout__darkriscv: ok (19.4 s, 8475 gates)
+[04:37:48] sky130hd__riscv_heldout__femtorv32_quark: ok (9.7 s, 5741 gates)
+[04:37:50] nangate45__riscv_heldout__serv: ok (23.3 s, 5218 gates)
+[04:37:52] sky130hd__riscv_heldout__picorv32: ok (11.3 s, 9664 gates)
+[04:37:58] sky130hd__riscv_heldout__serv: ok (8.2 s, 5218 gates)
+[04:38:01] sky130hd__riscv_heldout__darkriscv: ok (14.4 s, 8475 gates)
+[04:38:06] nangate45__riscv_heldout__femtorv32_electron: ok (17.9 s, 14737 gates)
+[04:38:14] nangate45__riscv_heldout__femtorv32_gracilis: ok (21.7 s, 16365 gates)
+[04:38:20] sky130hd__riscv_heldout__femtorv32_electron: ok (13.7 s, 14737 gates)
+[04:38:32] sky130hd__riscv_heldout__femtorv32_gracilis: ok (18.6 s, 16365 gates)
+[04:38:32] 
+                                         key status  n_pre_cells  n_ff  seconds
+          nangate45__riscv_heldout__picorv32     ok         9664  1601     13.7
+           sky130hd__riscv_heldout__picorv32     ok         9664  1601     11.3
+              nangate45__riscv_heldout__serv     ok         5218  1336     23.3
+               sky130hd__riscv_heldout__serv     ok         5218  1336      8.2
+         nangate45__riscv_heldout__darkriscv     ok         8475  1688     19.4
+          sky130hd__riscv_heldout__darkriscv     ok         8475  1688     14.4
+   nangate45__riscv_heldout__femtorv32_quark     ok         5741  1215     11.7
+    sky130hd__riscv_heldout__femtorv32_quark     ok         5741  1215      9.7
+nangate45__riscv_heldout__femtorv32_electron     ok        14737  1401     17.9
+ sky130hd__riscv_heldout__femtorv32_electron     ok        14737  1401     13.7
+nangate45__riscv_heldout__femtorv32_gracilis     ok        16365  1509     21.7
+ sky130hd__riscv_heldout__femtorv32_gracilis     ok        16365  1509     18.6
+[04:43:59] 
+      lib activity              model     MAPE    MdAPE     MALE     R2_log  Spearman  n  worst_ratio  best_ratio
+nangate45      0.1 PhysLibXGB@rtl+seq 0.250484 0.231667 0.140009  -0.035156  0.885714  6     2.121284    0.970649
+nangate45      0.1         Ensemble-E 0.274232 0.255001 0.154394  -0.176243  0.885714  6     2.179855    1.049293
+nangate45      0.1     PhysLibXGB@rtl 0.297535 0.237182 0.161248  -0.036546  0.828571  6     1.960326    1.198117
+nangate45      0.1        NNLS-energy 0.306326 0.277341 0.173146  -0.344797  0.942857  6     2.241257    1.128872
+nangate45      0.1            RF@base 0.403680 0.350581 0.250930  -1.738828  0.542857  6     3.042645    1.142272
+nangate45      0.1            XGB@rtl 0.451528 0.525747 0.271764  -1.594392  0.828571  6     2.305813    1.361376
+nangate45      0.1           SVM@base 0.448953 0.531650 0.299153  -2.946301 -0.085714  6     4.169527    1.159707
+nangate45      0.1       LibPriorOnly 0.535643 0.550546 0.345739  -3.081535  0.714286  6     3.312911    1.493328
+nangate45      0.1           XGB@base 0.561689 0.543084 0.391489  -4.745424  0.600000  6     4.762839    1.384567
+nangate45      0.1           KNN@base 0.597512 0.646388 0.435138  -5.997636  0.405840  6     4.809805    1.423001
+nangate45      0.1            LR@base 0.669860 0.734779 0.518064  -8.357410  0.485714  6     5.694208    1.723056
+nangate45      0.1        Naive@gates 0.776548 0.786942 0.666794 -13.337818  0.714286  6     7.406927    2.916656
+ sky130hd      0.1     PhysLibXGB@rtl 0.257317 0.168181 0.152780   0.395259  1.000000  6     2.567229    0.980742
+ sky130hd      0.1 PhysLibXGB@rtl+seq 0.282325 0.239422 0.159318   0.346709  1.000000  6     2.739350    0.762308
+ sky130hd      0.1         Ensemble-E 0.263211 0.135122 0.161524   0.253720  1.000000  6     2.976867    0.890077
+ sky130hd      0.1        NNLS-energy 0.260046 0.135933 0.169428   0.116502  0.942857  6     3.239711    0.973775
+ sky130hd      0.1            XGB@rtl 0.387786 0.347765 0.237036  -0.034053  1.000000  6     3.072904    1.167822
+ sky130hd      0.1            RF@base 0.387557 0.281432 0.254208  -0.504355  0.257143  6     4.446613    0.830435
+ sky130hd      0.1           KNN@base 0.455208 0.475133 0.263295  -0.425233  0.115954  6     4.047431    0.571456
+ sky130hd      0.1           SVM@base 0.633547 0.644312 0.293520  -0.575647 -0.771429  6     3.974641    0.433896
+ sky130hd      0.1       LibPriorOnly 0.501283 0.472563 0.321732  -0.604584  0.942857  6     3.694974    1.462112
+ sky130hd      0.1           XGB@base 0.506143 0.484292 0.344778  -1.040699  0.657143  6     4.599228    1.401435
+ sky130hd      0.1            LR@base 0.540837 0.579753 0.436771  -2.785226 -0.085714  6     7.877235    1.225555
+ sky130hd      0.1        Naive@gates 0.773242 0.775340 0.658985  -4.882714  0.942857  6     7.129242    3.022950

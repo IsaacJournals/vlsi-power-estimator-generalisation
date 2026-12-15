@@ -1,0 +1,12 @@
+{
+ "key": "nangate45__epfl_arith__hyp",
+ "lib": "nangate45",
+ "family": "epfl_arith",
+ "name": "hyp",
+ "status": "deferred_size",
+ "msg": "420512 gates > cap 60000",
+ "top": "top",
+ "n_pre_cells": 420512,
+ "t_pre": 180.8,
+ "seconds": 180.8
+}

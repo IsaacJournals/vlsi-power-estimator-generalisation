@@ -1,0 +1,77 @@
+{
+ "key": "nangate45__iscas89__s5378",
+ "lib": "nangate45",
+ "family": "iscas89",
+ "name": "s5378",
+ "status": "ok",
+ "msg": "",
+ "top": "s5378",
+ "n_pre_cells": 2544,
+ "t_pre": 2.0,
+ "t_map": 1.4,
+ "clock_port": "CK",
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 7.38e-05,
+    "switching": 3.41e-06,
+    "leakage": 1.27e-05,
+    "total": 8.99e-05
+   },
+   "Combinational": {
+    "internal": 5.45e-06,
+    "switching": 5.22e-06,
+    "leakage": 1.57e-05,
+    "total": 2.64e-05
+   },
+   "Total": {
+    "internal": 7.92e-05,
+    "switching": 8.63e-06,
+    "leakage": 2.84e-05,
+    "total": 0.000116
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 8.07e-05,
+    "switching": 6.82e-06,
+    "leakage": 1.27e-05,
+    "total": 0.0001
+   },
+   "Combinational": {
+    "internal": 1.09e-05,
+    "switching": 1.04e-05,
+    "leakage": 1.57e-05,
+    "total": 3.7e-05
+   },
+   "Total": {
+    "internal": 9.16e-05,
+    "switching": 1.73e-05,
+    "leakage": 2.84e-05,
+    "total": 0.000137
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 9.46e-05,
+    "switching": 1.36e-05,
+    "leakage": 1.27e-05,
+    "total": 0.000121
+   },
+   "Combinational": {
+    "internal": 2.18e-05,
+    "switching": 2.09e-05,
+    "leakage": 1.57e-05,
+    "total": 5.84e-05
+   },
+   "Total": {
+    "internal": 0.000116,
+    "switching": 3.45e-05,
+    "leakage": 2.84e-05,
+    "total": 0.000179
+   }
+  }
+ },
+ "t_sta": 1.2,
+ "seconds": 4.7
+}

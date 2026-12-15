@@ -1,0 +1,14 @@
+{
+ "key": "nangate45__opencores__fpu",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "fpu",
+ "status": "timeout",
+ "msg": "",
+ "top": "fpu",
+ "n_pre_cells": 24236,
+ "t_pre": 105.9,
+ "n_ff": 663,
+ "ff_expected": null,
+ "seconds": 3706.0
+}

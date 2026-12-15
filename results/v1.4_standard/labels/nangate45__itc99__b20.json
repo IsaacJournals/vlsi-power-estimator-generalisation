@@ -1,0 +1,77 @@
+{
+ "key": "nangate45__itc99__b20",
+ "lib": "nangate45",
+ "family": "itc99",
+ "name": "b20",
+ "status": "ok",
+ "msg": "",
+ "top": "b20",
+ "n_pre_cells": 22496,
+ "t_pre": 21.3,
+ "t_map": 5.4,
+ "clock_port": "CK",
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000205,
+    "switching": 1.55e-05,
+    "leakage": 3.4e-05,
+    "total": 0.000254
+   },
+   "Combinational": {
+    "internal": 0.000199,
+    "switching": 0.000227,
+    "leakage": 0.000139,
+    "total": 0.000565
+   },
+   "Total": {
+    "internal": 0.000403,
+    "switching": 0.000243,
+    "leakage": 0.000173,
+    "total": 0.000819
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000236,
+    "switching": 3.1e-05,
+    "leakage": 3.4e-05,
+    "total": 0.000301
+   },
+   "Combinational": {
+    "internal": 0.000398,
+    "switching": 0.000454,
+    "leakage": 0.000139,
+    "total": 0.000991
+   },
+   "Total": {
+    "internal": 0.000633,
+    "switching": 0.000485,
+    "leakage": 0.000173,
+    "total": 0.00129
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000298,
+    "switching": 6.21e-05,
+    "leakage": 3.4e-05,
+    "total": 0.000394
+   },
+   "Combinational": {
+    "internal": 0.000795,
+    "switching": 0.000908,
+    "leakage": 0.000139,
+    "total": 0.00184
+   },
+   "Total": {
+    "internal": 0.00109,
+    "switching": 0.00097,
+    "leakage": 0.000173,
+    "total": 0.00224
+   }
+  }
+ },
+ "t_sta": 4.2,
+ "seconds": 31.0
+}

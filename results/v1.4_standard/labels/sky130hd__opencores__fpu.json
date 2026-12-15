@@ -1,0 +1,14 @@
+{
+ "key": "sky130hd__opencores__fpu",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "fpu",
+ "status": "timeout",
+ "msg": "",
+ "top": "fpu",
+ "n_pre_cells": 24236,
+ "t_pre": 0.3,
+ "n_ff": 663,
+ "ff_expected": null,
+ "seconds": 3600.5
+}

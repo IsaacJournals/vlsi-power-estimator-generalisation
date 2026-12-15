@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__opencores__aes_inv_cipher",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "aes_inv_cipher",
+ "status": "ok",
+ "msg": "",
+ "top": "aes_inv_cipher_top",
+ "n_pre_cells": 14545,
+ "t_pre": 10.7,
+ "n_ff": 2104,
+ "ff_expected": null,
+ "t_map": 13.5,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000884,
+    "switching": 3.86e-05,
+    "leakage": 0.000166,
+    "total": 0.00109
+   },
+   "Combinational": {
+    "internal": 0.000533,
+    "switching": 0.000329,
+    "leakage": 0.000381,
+    "total": 0.00124
+   },
+   "Total": {
+    "internal": 0.00142,
+    "switching": 0.000367,
+    "leakage": 0.000548,
+    "total": 0.00233
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.001,
+    "switching": 7.72e-05,
+    "leakage": 0.000166,
+    "total": 0.00124
+   },
+   "Combinational": {
+    "internal": 0.00107,
+    "switching": 0.000657,
+    "leakage": 0.000381,
+    "total": 0.00211
+   },
+   "Total": {
+    "internal": 0.00207,
+    "switching": 0.000735,
+    "leakage": 0.000548,
+    "total": 0.00335
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00123,
+    "switching": 0.000154,
+    "leakage": 0.000166,
+    "total": 0.00155
+   },
+   "Combinational": {
+    "internal": 0.00213,
+    "switching": 0.00131,
+    "leakage": 0.000381,
+    "total": 0.00383
+   },
+   "Total": {
+    "internal": 0.00337,
+    "switching": 0.00147,
+    "leakage": 0.000548,
+    "total": 0.00538
+   }
+  }
+ },
+ "t_sta": 12.6,
+ "seconds": 37.0
+}

@@ -1,0 +1,9 @@
+{
+ "key": "sky130hd__itc99__b05",
+ "lib": "sky130hd",
+ "family": "itc99",
+ "name": "b05",
+ "status": "yosys_pre_fail",
+ "msg": "src0.v:7: ERROR: Duplicate module port `\\U589'.\n",
+ "seconds": 0.3
+}

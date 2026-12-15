@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__riscv_heldout__darkriscv",
+ "lib": "sky130hd",
+ "family": "riscv_heldout",
+ "name": "darkriscv",
+ "status": "ok",
+ "msg": "",
+ "top": "darkriscv",
+ "n_pre_cells": 8475,
+ "t_pre": 0.1,
+ "n_ff": 1688,
+ "ff_expected": null,
+ "t_map": 9.6,
+ "clock_port": "CLK",
+ "clock_ports": [
+  "CLK"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00719,
+    "switching": 0.000293,
+    "leakage": 1.42e-08,
+    "total": 0.00749
+   },
+   "Combinational": {
+    "internal": 0.0013,
+    "switching": 0.000979,
+    "leakage": 1.67e-08,
+    "total": 0.00228
+   },
+   "Total": {
+    "internal": 0.0085,
+    "switching": 0.00127,
+    "leakage": 3.1e-08,
+    "total": 0.00977
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00751,
+    "switching": 0.000587,
+    "leakage": 1.42e-08,
+    "total": 0.0081
+   },
+   "Combinational": {
+    "internal": 0.00261,
+    "switching": 0.00196,
+    "leakage": 1.67e-08,
+    "total": 0.00457
+   },
+   "Total": {
+    "internal": 0.0101,
+    "switching": 0.00254,
+    "leakage": 3.1e-08,
+    "total": 0.0127
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00815,
+    "switching": 0.00117,
+    "leakage": 1.42e-08,
+    "total": 0.00932
+   },
+   "Combinational": {
+    "internal": 0.00522,
+    "switching": 0.00391,
+    "leakage": 1.67e-08,
+    "total": 0.00913
+   },
+   "Total": {
+    "internal": 0.0134,
+    "switching": 0.00509,
+    "leakage": 3.1e-08,
+    "total": 0.0185
+   }
+  }
+ },
+ "t_sta": 4.6,
+ "seconds": 14.4
+}

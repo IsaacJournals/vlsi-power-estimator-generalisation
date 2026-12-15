@@ -1,0 +1,83 @@
+{
+ "key": "nangate45__opencores__pci",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "pci",
+ "status": "ok",
+ "msg": "",
+ "top": "pci_bridge32",
+ "n_pre_cells": 12635,
+ "t_pre": 10.2,
+ "n_ff": 3408,
+ "ff_expected": null,
+ "t_map": 12.6,
+ "clock_port": "wb_clk_i",
+ "clock_ports": [
+  "wb_clk_i",
+  "pci_clk_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00157,
+    "switching": 4.64e-05,
+    "leakage": 0.00027,
+    "total": 0.00188
+   },
+   "Combinational": {
+    "internal": 0.00035,
+    "switching": 0.000137,
+    "leakage": 0.00026,
+    "total": 0.000747
+   },
+   "Total": {
+    "internal": 0.00192,
+    "switching": 0.000183,
+    "leakage": 0.00053,
+    "total": 0.00263
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00177,
+    "switching": 9.29e-05,
+    "leakage": 0.00027,
+    "total": 0.00213
+   },
+   "Combinational": {
+    "internal": 0.0007,
+    "switching": 0.000273,
+    "leakage": 0.00026,
+    "total": 0.00123
+   },
+   "Total": {
+    "internal": 0.00247,
+    "switching": 0.000366,
+    "leakage": 0.00053,
+    "total": 0.00336
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00216,
+    "switching": 0.000186,
+    "leakage": 0.00027,
+    "total": 0.00262
+   },
+   "Combinational": {
+    "internal": 0.0014,
+    "switching": 0.000546,
+    "leakage": 0.00026,
+    "total": 0.00221
+   },
+   "Total": {
+    "internal": 0.00356,
+    "switching": 0.000732,
+    "leakage": 0.00053,
+    "total": 0.00482
+   }
+  }
+ },
+ "t_sta": 10.0,
+ "seconds": 33.0
+}

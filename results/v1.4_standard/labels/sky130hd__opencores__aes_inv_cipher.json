@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__opencores__aes_inv_cipher",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "aes_inv_cipher",
+ "status": "ok",
+ "msg": "",
+ "top": "aes_inv_cipher_top",
+ "n_pre_cells": 14545,
+ "t_pre": 0.3,
+ "n_ff": 2104,
+ "ff_expected": null,
+ "t_map": 15.4,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00913,
+    "switching": 0.000246,
+    "leakage": 1.78e-08,
+    "total": 0.00937
+   },
+   "Combinational": {
+    "internal": 0.00935,
+    "switching": 0.0106,
+    "leakage": 2.88e-08,
+    "total": 0.02
+   },
+   "Total": {
+    "internal": 0.0185,
+    "switching": 0.0109,
+    "leakage": 4.66e-08,
+    "total": 0.0294
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00968,
+    "switching": 0.000491,
+    "leakage": 1.78e-08,
+    "total": 0.0102
+   },
+   "Combinational": {
+    "internal": 0.0187,
+    "switching": 0.0213,
+    "leakage": 2.88e-08,
+    "total": 0.04
+   },
+   "Total": {
+    "internal": 0.0284,
+    "switching": 0.0218,
+    "leakage": 4.66e-08,
+    "total": 0.0502
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0108,
+    "switching": 0.000983,
+    "leakage": 1.78e-08,
+    "total": 0.0118
+   },
+   "Combinational": {
+    "internal": 0.0374,
+    "switching": 0.0426,
+    "leakage": 2.88e-08,
+    "total": 0.08
+   },
+   "Total": {
+    "internal": 0.0482,
+    "switching": 0.0436,
+    "leakage": 4.66e-08,
+    "total": 0.0918
+   }
+  }
+ },
+ "t_sta": 13.4,
+ "seconds": 29.3
+}

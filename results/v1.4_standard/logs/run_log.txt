@@ -1,0 +1,175 @@
+[12:30:52] P27 pipeline 1.4 MODE=STANDARD account=<run account> seeds=[11, 22, 33]
+[12:30:59] fetched iwls @ 10c3fb51d081
+[12:31:09] labelling 103 circuits x 2 libraries with 2 parallel workers
+[12:31:09] progress 1/103 circuits, elapsed 0.3 min, ETA 28.6 min
+[12:31:09] progress 11/103 circuits, elapsed 0.3 min, ETA 2.4 min
+[12:31:09] progress 21/103 circuits, elapsed 0.3 min, ETA 1.1 min
+[12:31:09] nangate45__iscas89__s1196: re-labelling (v1.3 flip-flop fix)
+[12:31:09] progress 31/103 circuits, elapsed 0.3 min, ETA 0.7 min
+[12:31:09] nangate45__iscas89__s820: re-labelling (v1.3 flip-flop fix)
+[12:31:10] nangate45__iscas89__s1196: ff_mismatch (1.3 s, 540 gates)
+[12:31:10] sky130hd__iscas89__s1196: re-labelling (v1.3 flip-flop fix)
+[12:31:11] sky130hd__iscas89__s1196: ff_mismatch (0.5 s, 540 gates)
+[12:31:11] progress 41/103 circuits, elapsed 0.3 min, ETA 0.5 min
+[12:31:11] nangate45__iscas89__s832: re-labelling (v1.3 flip-flop fix)
+[12:31:11] progress 51/103 circuits, elapsed 0.3 min, ETA 0.3 min
+[12:31:15] nangate45__iscas89__s832: ok (4.5 s, 512 gates)
+[12:31:15] sky130hd__iscas89__s832: re-labelling (v1.3 flip-flop fix)
+[12:31:15] nangate45__iscas89__s820: ok (6.4 s, 500 gates)
+[12:31:15] sky130hd__iscas89__s820: re-labelling (v1.3 flip-flop fix)
+[12:31:23] sky130hd__iscas89__s832: ok (7.9 s, 512 gates)
+[12:31:23] nangate45__iscas89__s953: re-labelling (v1.3 flip-flop fix)
+[12:31:23] sky130hd__iscas89__s820: ok (8.0 s, 500 gates)
+[12:31:27] nangate45__iscas89__s953: ok (4.0 s, 597 gates)
+[12:31:27] sky130hd__iscas89__s953: re-labelling (v1.3 flip-flop fix)
+[12:31:32] sky130hd__iscas89__s953: ok (4.6 s, 597 gates)
+[12:31:32] progress 61/103 circuits, elapsed 0.7 min, ETA 0.5 min
+[12:31:32] progress 71/103 circuits, elapsed 0.7 min, ETA 0.3 min
+[12:31:50] nangate45__opencores__ac97_ctrl: ok (26.5 s, 7306 gates)
+[12:31:59] nangate45__opencores__aes_cipher: ok (27.0 s, 10305 gates)
+[12:32:03] sky130hd__opencores__ac97_ctrl: ok (12.6 s, 7306 gates)
+[12:32:03] progress 81/103 circuits, elapsed 1.2 min, ETA 0.3 min
+[12:32:20] sky130hd__opencores__aes_cipher: ok (21.0 s, 10305 gates)
+[12:32:29] nangate45__opencores__des_area: ok (8.6 s, 1919 gates)
+[12:32:34] sky130hd__opencores__des_area: ok (5.6 s, 1919 gates)
+[12:32:40] nangate45__opencores__aes_inv_cipher: ok (37.0 s, 14545 gates)
+[12:33:03] nangate45__opencores__des_perf: ok (28.8 s, 12336 gates)
+[12:33:09] sky130hd__opencores__aes_inv_cipher: ok (29.3 s, 14545 gates)
+[12:33:19] nangate45__opencores__des3_area: ok (9.7 s, 3501 gates)
+[12:33:26] sky130hd__opencores__des_perf: ok (23.1 s, 12336 gates)
+[12:33:27] sky130hd__opencores__des3_area: ok (8.1 s, 3501 gates)
+[12:34:46] nangate45__opencores__ethernet: ok (79.6 s, 31327 gates)
+[12:36:00] sky130hd__opencores__ethernet: ok (74.2 s, 31327 gates)
+[12:36:06] nangate45__opencores__i2c: ok (5.4 s, 1135 gates)
+[12:36:12] sky130hd__opencores__i2c: ok (6.0 s, 1135 gates)
+[12:36:38] nangate45__opencores__mem_ctrl: ok (26.3 s, 16034 gates)
+[12:36:52] sky130hd__opencores__mem_ctrl: ok (14.3 s, 16034 gates)
+[12:37:25] nangate45__opencores__pci: ok (33.0 s, 12635 gates)
+[12:37:52] sky130hd__opencores__pci: ok (26.5 s, 12635 gates)
+[12:37:56] nangate45__opencores__sasc: ok (3.7 s, 365 gates)
+[12:38:02] sky130hd__opencores__sasc: ok (6.6 s, 365 gates)
+[12:38:06] nangate45__opencores__simple_spi: ok (4.0 s, 714 gates)
+[12:38:11] sky130hd__opencores__simple_spi: ok (4.4 s, 714 gates)
+[12:38:22] nangate45__opencores__spi: ok (11.7 s, 3140 gates)
+[12:38:33] sky130hd__opencores__spi: ok (10.3 s, 3140 gates)
+[12:38:36] nangate45__opencores__ss_pcm: ok (3.9 s, 164 gates)
+[12:38:40] sky130hd__opencores__ss_pcm: ok (3.9 s, 164 gates)
+[12:38:56] nangate45__opencores__systemcaes: ok (15.9 s, 8620 gates)
+[12:39:11] sky130hd__opencores__systemcaes: ok (14.5 s, 8620 gates)
+[12:39:17] nangate45__opencores__systemcdes: ok (6.0 s, 1627 gates)
+[12:39:25] sky130hd__opencores__systemcdes: ok (8.3 s, 1627 gates)
+[12:39:50] nangate45__opencores__tv80: ok (24.4 s, 8383 gates)
+[12:40:03] sky130hd__opencores__tv80: ok (13.7 s, 8383 gates)
+[12:40:27] nangate45__opencores__usb_funct: ok (23.7 s, 11332 gates)
+[12:40:43] sky130hd__opencores__usb_funct: ok (16.3 s, 11332 gates)
+[12:40:47] nangate45__opencores__usb_phy: ok (3.6 s, 507 gates)
+[12:40:51] sky130hd__opencores__usb_phy: ok (3.9 s, 507 gates)
+[12:42:52] nangate45__opencores__vga_lcd: ok (121.4 s, 39396 gates)
+[12:44:52] sky130hd__opencores__vga_lcd: ok (119.4 s, 39396 gates)
+[12:46:02] nangate45__opencores__wb_conmax: ok (70.5 s, 52328 gates)
+[12:46:41] sky130hd__opencores__wb_conmax: ok (38.7 s, 52328 gates)
+[12:47:09] nangate45__opencores__wb_dma: ok (28.1 s, 4462 gates)
+[12:47:17] sky130hd__opencores__wb_dma: ok (7.9 s, 4462 gates)
+[13:35:13] nangate45__opencores__fpu: timeout (3706.0 s, 24236 gates)
+[14:35:13] sky130hd__opencores__fpu: timeout (3600.5 s, 24236 gates)
+[14:35:14] progress 91/103 circuits, elapsed 124.4 min, ETA 16.4 min
+[14:35:14] progress 101/103 circuits, elapsed 124.4 min, ETA 2.5 min
+[14:35:20] characterised $_AND_ on nangate45: {'0.05': '3.781e-08', '0.1': '5.047e-08', '0.2': '7.578e-08'}
+[14:35:25] characterised $_OR_ on nangate45: {'0.05': '3.563e-08', '0.1': '4.859e-08', '0.2': '7.438e-08'}
+[14:35:29] characterised $_XOR_ on nangate45: {'0.05': '4.422e-08', '0.1': '5.219e-08', '0.2': '6.828e-08'}
+[14:35:36] characterised $_NAND_ on nangate45: {'0.05': '2.531e-08', '0.1': '3.328e-08', '0.2': '4.922e-08'}
+[14:35:40] characterised $_NOR_ on nangate45: {'0.05': '2.906e-08', '0.1': '3.703e-08', '0.2': '5.281e-08'}
+[14:35:45] characterised $_XNOR_ on nangate45: {'0.05': '4.437e-08', '0.1': '5.234e-08', '0.2': '6.812e-08'}
+[14:35:52] characterised $_ANDNOT_ on nangate45: {'0.05': '5.406e-08', '0.1': '7.266e-08', '0.2': '1.097e-07'}
+[14:35:56] characterised $_ORNOT_ on nangate45: {'0.05': '5.031e-08', '0.1': '6.891e-08', '0.2': '1.059e-07'}
+[14:36:00] characterised $_NOT_ on nangate45: {'0.05': '2.000e-08', '0.1': '2.562e-08', '0.2': '3.672e-08'}
+[14:36:07] characterised $_MUX_ on nangate45: {'0.05': '6.063e-08', '0.1': '8.516e-08', '0.2': '1.345e-07'}
+[14:36:12] characterised FF on nangate45: {'0.05': '4.891e-07', '0.1': '5.359e-07', '0.2': '6.312e-07'}
+[14:38:28] characterised $_AND_ on sky130hd: {'0.05': '4.359e-08', '0.1': '8.703e-08', '0.2': '1.734e-07'}
+[14:38:33] characterised $_OR_ on sky130hd: {'0.05': '4.828e-08', '0.1': '9.656e-08', '0.2': '1.937e-07'}
+[14:38:42] characterised $_XOR_ on sky130hd: {'0.05': '6.641e-08', '0.1': '1.328e-07', '0.2': '2.656e-07'}
+[14:38:48] characterised $_NAND_ on sky130hd: {'0.05': '2.500e-08', '0.1': '5.016e-08', '0.2': '1.002e-07'}
+[14:38:56] characterised $_NOR_ on sky130hd: {'0.05': '2.766e-08', '0.1': '5.516e-08', '0.2': '1.103e-07'}
+[14:39:01] characterised $_XNOR_ on sky130hd: {'0.05': '1.052e-07', '0.1': '2.109e-07', '0.2': '4.203e-07'}
+[14:39:09] characterised $_ANDNOT_ on sky130hd: {'0.05': '5.422e-08', '0.1': '1.084e-07', '0.2': '2.172e-07'}
+[14:39:16] characterised $_ORNOT_ on sky130hd: {'0.05': '5.406e-08', '0.1': '1.081e-07', '0.2': '2.156e-07'}
+[14:39:24] characterised $_NOT_ on sky130hd: {'0.05': '2.000e-08', '0.1': '4.000e-08', '0.2': '8.016e-08'}
+[14:39:30] characterised $_MUX_ on sky130hd: {'0.05': '1.027e-07', '0.1': '2.047e-07', '0.2': '4.109e-07'}
+[14:39:36] characterised FF on sky130hd: {'0.05': '4.172e-06', '0.1': '4.281e-06', '0.2': '4.500e-06'}
+[14:41:46] label QC excluded: sky130hd__epfl_arith__sqrt, sky130hd__epfl_arith__log2, sky130hd__epfl_arith__sin, sky130hd__epfl_arith__multiplier, nangate45__opencores__vga_lcd, nangate45__epfl_arith__sqrt, sky130hd__epfl_ctrl__voter, nangate45__opencores__ethernet
+[14:41:46] 
+      lib     family  listed  labelled_ok  deferred_size  failed  ff_mismatch  structural_duplicates_removed  qc_excluded  final_n
+nangate45 epfl_arith      10            9              1       0            0                              0            1        8
+nangate45  epfl_ctrl      10           10              0       0            0                              0            0       10
+nangate45    iscas85      11           11              0       0            0                              0            0       11
+nangate45    iscas89      28           27              0       0            1                              0            0       27
+nangate45      itc99      21           19              0       2            0                              0            0       19
+nangate45  opencores      23           22              0       1            0                              0            2       20
+ sky130hd epfl_arith      10            9              1       0            0                              0            4        5
+ sky130hd  epfl_ctrl      10           10              0       0            0                              0            1        9
+ sky130hd    iscas85      11           11              0       0            0                              0            0       11
+ sky130hd    iscas89      28           27              0       0            1                              0            0       27
+ sky130hd      itc99      21           19              0       2            0                              0            0       19
+ sky130hd  opencores      23           22              0       1            0                              0            0       22
+[15:58:53] 
+                    model     MALE    MdAPE  MAPE_mean  MAPE_sd   R2_log  Spearman  n
+       PhysLibXGB@rtl+seq 0.130462 0.251342   0.298483 0.007668 0.968378  0.981382 95
+              PhysXGB@rtl 0.133841 0.269664   0.320244 0.007441 0.968469  0.980915 95
+              NNLS-energy 0.135744 0.195998   0.281397 0.000000 0.956766  0.978727 95
+        PhysiPower-Hybrid 0.142377 0.243881   0.308250 0.013232 0.961911  0.973886 95
+                 XGB@post 0.144734 0.240818   0.371506 0.019694 0.947777  0.981729 95
+                PriorOnly 0.148778 0.269160   0.435129 0.000000 0.953727  0.971959 95
+             NNLS+XGB@rtl 0.149882 0.298799   0.386352 0.006197 0.956200  0.977553 95
+     PhysiPower-GNN@graph 0.152177 0.302040   0.310280 0.022748 0.951777  0.970638 95
+      LibPriorOnly[logic] 0.153388 0.283570   0.369497 0.000000 0.957938  0.973589 95
+                  RF@post 0.155515 0.255217   0.453789 0.011791 0.944827  0.973190 95
+         SVM@base[random] 0.156151 0.240111   0.443294 0.141457 0.927185  0.956749 19
+           PhysLibXGB@rtl 0.157095 0.306771   0.375956 0.001556 0.951513  0.967416 95
+          RF@base[random] 0.166627 0.261538   0.441549 0.223452 0.922177  0.955524 19
+           RF@post[logic] 0.177390 0.370189   0.463378 0.006887 0.949406  0.967997 95
+          XGB@post[logic] 0.177958 0.366559   0.405320 0.007937 0.947229  0.966185 95
+PhysLibXGB@rtl+seq[logic] 0.182123 0.344417   0.448914 0.026403 0.945732  0.960147 95
+    PhysLibXGB@rtl[logic] 0.188398 0.369329   0.470635 0.021359 0.941817  0.959932 95
+         PriorOnly[logic] 0.200424 0.415740   0.505564 0.000000 0.936649  0.958416 95
+       Naive@gates[logic] 0.211594 0.445524   0.514179 0.000000 0.920061  0.954790 95
+       PhysXGB@rtl[logic] 0.224141 0.454437   0.545400 0.008182 0.916963  0.950675 95
+             LibPriorOnly 0.230305 0.327019   0.792112 0.000000 0.891244  0.925080 95
+         KNN@base[random] 0.239827 0.431016   0.679904 0.240070 0.858631  0.899213 19
+                  XGB@rtl 0.242799 0.385289   0.517686 0.010840 0.853666  0.941894 95
+          LR@base[random] 0.245566 0.381168   0.661923 0.151050 0.860208  0.914470 19
+       NNLS-energy[logic] 0.253673 0.382408   0.446207 0.000000 0.868588  0.943403 95
+                   RF@rtl 0.254796 0.357503   0.670708 0.004047 0.846409  0.917490 95
+            RF@rtl[logic] 0.291732 0.561412   0.628397 0.007709 0.852483  0.924777 95
+      NNLS+XGB@rtl[logic] 0.298746 0.519668   0.642463 0.010127 0.849904  0.919658 95
+           XGB@rtl[logic] 0.308046 0.546110   0.605423 0.010063 0.818920  0.915822 95
+  LogLinear@counts[logic] 0.317081 0.463717   0.514486 0.000000 0.725798  0.849029 95
+              Naive@gates 0.322840 0.467218   0.954467 0.000000 0.804823  0.881343 95
+         LogLinear@counts 0.346181 0.454865   0.619447 0.000000 0.685488  0.849526 95
+                 SVM@base 0.358352 0.673623   0.827768 0.000000 0.757915  0.902270 95
+                  LR@base 0.401735 0.684449   0.842854 0.000000 0.630776  0.808428 95
+                 XGB@base 0.413679 0.636414   0.709574 0.021397 0.584879  0.813483 95
+          XGB@base[logic] 0.445849 0.671831   0.787982 0.008227 0.566903  0.762917 95
+                  RF@base 0.451206 0.658839   0.797877 0.007667 0.520628  0.766303 95
+           LR@base[logic] 0.473385 0.712272   1.062248 0.000000 0.514992  0.716840 95
+                 KNN@base 0.490030 0.777354   1.352632 0.000000 0.546958  0.738091 95
+           RF@base[logic] 0.510527 0.776634   0.905533 0.007656 0.423139  0.700191 95
+          KNN@base[logic] 0.535599 0.822063   1.080468 0.000000 0.503514  0.699086 95
+          SVM@base[logic] 0.547537 0.802340   0.985875 0.000000 0.376189  0.694359 95
+[15:58:58] 
+     reference           comparator  n_circuits  MALE_ref  MALE_comp  ref_better_share   p_wilcoxon  mean_APE_ref  mean_APE_comp  diff_comp_minus_ref     ci_lo     ci_hi         t        p       d_z       p_holm  p_holm_ttest_APE
+PhysLibXGB@rtl    PhysiPower-Hybrid          95  0.157095   0.142377          0.410526 1.121336e-01      0.375956       0.308250            -0.067706 -0.115158 -0.023772 -2.903658 0.004596 -0.297909 6.728016e-01          0.036771
+PhysLibXGB@rtl PhysiPower-GNN@graph          95  0.157095   0.152177          0.484211 8.353351e-01      0.375956       0.310280            -0.065676 -0.141250  0.006505 -1.722667 0.088237 -0.176742 1.000000e+00          0.441186
+PhysLibXGB@rtl         NNLS+XGB@rtl          95  0.157095   0.149882          0.484211 7.636733e-01      0.375956       0.386352             0.010395 -0.068861  0.091503  0.244504 0.807373  0.025086 1.000000e+00          1.000000
+PhysLibXGB@rtl          PhysXGB@rtl          95  0.157095   0.133841          0.368421 1.682832e-02      0.375956       0.320244            -0.055713 -0.095816 -0.018784 -2.794642 0.006298 -0.286724 1.177982e-01          0.044087
+PhysLibXGB@rtl   PhysLibXGB@rtl+seq          95  0.157095   0.130462          0.389474 5.622050e-03      0.375956       0.298483            -0.077473 -0.123998 -0.037323 -3.507431 0.000696 -0.359855 4.497640e-02          0.007654
+PhysLibXGB@rtl              XGB@rtl          95  0.157095   0.242799          0.631579 7.016652e-04      0.375956       0.517686             0.141730  0.000496  0.336013  1.619066 0.108784  0.166113 6.314987e-03          0.441186
+PhysLibXGB@rtl             XGB@base          95  0.157095   0.413679          0.757895 8.678561e-10      0.375956       0.709574             0.333618  0.175525  0.536347  3.706344 0.000355  0.380263 1.214999e-08          0.004263
+PhysLibXGB@rtl              RF@base          95  0.157095   0.451206          0.757895 2.995229e-10      0.375956       0.797877             0.421920  0.222833  0.688607  3.321718 0.001275  0.340801 4.492843e-09          0.012753
+PhysLibXGB@rtl              LR@base          95  0.157095   0.401735          0.694737 2.083660e-08      0.375956       0.842854             0.466897  0.288555  0.654416  4.872033 0.000004  0.499860 2.292026e-07          0.000067
+PhysLibXGB@rtl             KNN@base          95  0.157095   0.490030          0.842105 1.107274e-13      0.375956       1.352632             0.976676  0.615636  1.422483  4.735864 0.000008  0.485889 1.771638e-12          0.000108
+PhysLibXGB@rtl             SVM@base          95  0.157095   0.358352          0.768421 1.095243e-09      0.375956       0.827768             0.451812  0.267668  0.666760  4.357829 0.000034  0.447104 1.423816e-08          0.000436
+PhysLibXGB@rtl          NNLS-energy          95  0.157095   0.135744          0.421053 1.926217e-01      0.375956       0.281397            -0.094560 -0.183652  0.004054 -1.984083 0.050163 -0.203563 9.380036e-01          0.300978
+PhysLibXGB@rtl     LogLinear@counts          95  0.157095   0.346181          0.715789 8.408579e-07      0.375956       0.619447             0.243491  0.100390  0.401540  3.147693 0.002205  0.322946 8.408579e-06          0.019848
+PhysLibXGB@rtl            PriorOnly          95  0.157095   0.148778          0.484211 4.737513e-01      0.375956       0.435129             0.059173 -0.034823  0.163949  1.168076 0.245730  0.119842 1.000000e+00          0.737190
+PhysLibXGB@rtl          Naive@gates          95  0.157095   0.322840          0.757895 4.021729e-09      0.375956       0.954467             0.578510  0.372649  0.805925  5.134584 0.000002  0.526797 4.826075e-08          0.000024
+PhysLibXGB@rtl             XGB@post          95  0.157095   0.144734          0.473684 1.876007e-01      0.375956       0.371506            -0.004450 -0.140007  0.199898 -0.050205 0.960066 -0.005151 9.380036e-01          1.000000

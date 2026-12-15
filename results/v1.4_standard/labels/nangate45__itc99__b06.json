@@ -1,0 +1,77 @@
+{
+ "key": "nangate45__itc99__b06",
+ "lib": "nangate45",
+ "family": "itc99",
+ "name": "b06",
+ "status": "ok",
+ "msg": "",
+ "top": "b06",
+ "n_pre_cells": 90,
+ "t_pre": 0.4,
+ "t_map": 1.1,
+ "clock_port": "CK",
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 3.93e-06,
+    "switching": 3.22e-07,
+    "leakage": 6.33e-07,
+    "total": 4.88e-06
+   },
+   "Combinational": {
+    "internal": 3.77e-07,
+    "switching": 2.76e-07,
+    "leakage": 5.24e-07,
+    "total": 1.18e-06
+   },
+   "Total": {
+    "internal": 4.31e-06,
+    "switching": 5.99e-07,
+    "leakage": 1.16e-06,
+    "total": 6.06e-06
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 4.49e-06,
+    "switching": 6.45e-07,
+    "leakage": 6.33e-07,
+    "total": 5.76e-06
+   },
+   "Combinational": {
+    "internal": 7.55e-07,
+    "switching": 5.53e-07,
+    "leakage": 5.24e-07,
+    "total": 1.83e-06
+   },
+   "Total": {
+    "internal": 5.24e-06,
+    "switching": 1.2e-06,
+    "leakage": 1.16e-06,
+    "total": 7.6e-06
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 5.6e-06,
+    "switching": 1.29e-06,
+    "leakage": 6.33e-07,
+    "total": 7.52e-06
+   },
+   "Combinational": {
+    "internal": 1.51e-06,
+    "switching": 1.11e-06,
+    "leakage": 5.24e-07,
+    "total": 3.14e-06
+   },
+   "Total": {
+    "internal": 7.11e-06,
+    "switching": 2.4e-06,
+    "leakage": 1.16e-06,
+    "total": 1.07e-05
+   }
+  }
+ },
+ "t_sta": 0.9,
+ "seconds": 2.4
+}

@@ -1,0 +1,169 @@
+[14:42:55] P27 REVISION v1.7 stages=['B31', 'S1', 'C1', 'W1', 'R11b', 'X1', 'G2', 'G1'] account=<run account>
+[14:42:55] === stage B31 start
+[14:45:48] 
+             model               rule  coverage  mean_factor  median_factor  min_family_coverage_n8 worst_family  n_rows  n_circuits
+    PhysLibXGB@rtl         const@0.80     0.846        1.895          1.607                   0.417    opencores     285          95
+    PhysLibXGB@rtl         const@0.85     0.870        2.111          1.862                   0.500    opencores     285          95
+    PhysLibXGB@rtl         const@0.90     0.884        2.330          2.125                   0.550    opencores     285          95
+    PhysLibXGB@rtl      mondsize@0.80     0.853        2.068          1.717                   0.450    opencores     285          95
+    PhysLibXGB@rtl      mondsize@0.85     0.898        2.320          1.988                   0.617    opencores     285          95
+    PhysLibXGB@rtl      mondsize@0.90     0.954        3.137          3.027                   0.833    opencores     285          95
+    PhysLibXGB@rtl mondsize_famw@0.80     0.846        1.962          1.740                   0.450    opencores     285          95
+    PhysLibXGB@rtl mondsize_famw@0.85     0.884        2.153          1.862                   0.583    opencores     285          95
+    PhysLibXGB@rtl mondsize_famw@0.90     0.891        2.404          2.167                   0.583    opencores     285          95
+PhysLibXGB@rtl+seq         const@0.80     0.856        1.789          1.539                   0.600    opencores     285          95
+PhysLibXGB@rtl+seq         const@0.85     0.884        1.980          1.717                   0.617    opencores     285          95
+PhysLibXGB@rtl+seq         const@0.90     0.940        2.177          1.884                   0.750   epfl_arith     285          95
+PhysLibXGB@rtl+seq      mondsize@0.80     0.863        1.953          1.677                   0.600    opencores     285          95
+PhysLibXGB@rtl+seq      mondsize@0.85     0.923        2.156          1.851                   0.783    opencores     285          95
+PhysLibXGB@rtl+seq      mondsize@0.90     0.986        2.797          3.010                   0.833   epfl_arith     285          95
+PhysLibXGB@rtl+seq mondsize_famw@0.80     0.856        1.869          1.705                   0.600    opencores     285          95
+PhysLibXGB@rtl+seq mondsize_famw@0.85     0.895        2.025          1.852                   0.700    opencores     285          95
+PhysLibXGB@rtl+seq mondsize_famw@0.90     0.923        2.264          1.987                   0.750    opencores     285          95
+        Ensemble-E         const@0.80     0.839        1.636          1.570                   0.625   epfl_arith     285          95
+        Ensemble-E         const@0.85     0.895        1.727          1.667                   0.708   epfl_arith     285          95
+        Ensemble-E         const@0.90     0.923        1.806          1.772                   0.750   epfl_arith     285          95
+        Ensemble-E      mondsize@0.80     0.891        1.731          1.714                   0.625   epfl_arith     285          95
+        Ensemble-E      mondsize@0.85     0.933        1.891          1.916                   0.708   epfl_arith     285          95
+        Ensemble-E      mondsize@0.90     0.965        2.476          2.036                   0.750   epfl_arith     285          95
+        Ensemble-E mondsize_famw@0.80     0.860        1.658          1.714                   0.625   epfl_arith     285          95
+        Ensemble-E mondsize_famw@0.85     0.926        1.814          1.889                   0.625   epfl_arith     285          95
+        Ensemble-E mondsize_famw@0.90     0.937        2.068          2.019                   0.708   epfl_arith     285          95
+       NNLS-energy         const@0.80     0.800        1.776          1.830                   0.500   epfl_arith     285          95
+       NNLS-energy         const@0.85     0.863        1.962          1.941                   0.684        itc99     285          95
+       NNLS-energy         const@0.90     0.926        2.129          2.086                   0.750   epfl_arith     285          95
+       NNLS-energy      mondsize@0.80     0.853        1.768          1.898                   0.625   epfl_arith     285          95
+       NNLS-energy      mondsize@0.85     0.926        1.943          2.231                   0.850    opencores     285          95
+       NNLS-energy      mondsize@0.90     0.979        2.749          2.362                   0.875   epfl_arith     285          95
+       NNLS-energy mondsize_famw@0.80     0.842        1.727          1.898                   0.625   epfl_arith     285          95
+       NNLS-energy mondsize_famw@0.85     0.853        1.828          1.898                   0.625   epfl_arith     285          95
+       NNLS-energy mondsize_famw@0.90     0.937        2.242          2.221                   0.850    opencores     285          95
+[14:45:48] === stage S1 start
+[14:48:09] 
+               model  seed  MAPE  MdAPE  MALE  R2_log  Spearman    n
+ PhysLib2XGB@rtl+seq  22.0 0.276  0.224 0.113   0.974     0.987 95.0
+          Ensemble-E  22.0 0.266  0.243 0.124   0.971     0.985 95.0
+  PhysLibXGB@rtl+seq  22.0 0.298  0.251 0.130   0.968     0.981 95.0
+         PhysXGB@rtl  22.0 0.320  0.270 0.134   0.968     0.981 95.0
+         NNLS-energy  22.0 0.281  0.196 0.136   0.957     0.979 95.0
+       DensPriorOnly  22.0 0.333  0.192 0.140   0.948     0.979 95.0
+   PhysiPower-Hybrid  22.0 0.308  0.244 0.142   0.962     0.974 95.0
+            XGB@post  22.0 0.372  0.241 0.145   0.948     0.982 95.0
+           PriorOnly  22.0 0.435  0.269 0.149   0.954     0.972 95.0
+        NNLS+XGB@rtl  22.0 0.386  0.299 0.150   0.956     0.978 95.0
+PhysiPower-GNN@graph  22.0 0.310  0.302 0.152   0.952     0.971 95.0
+             RF@post  22.0 0.454  0.255 0.156   0.945     0.973 95.0
+     DensXGB@rtl+seq  22.0 0.459  0.200 0.157   0.934     0.971 95.0
+      PhysLibXGB@rtl  22.0 0.376  0.307 0.157   0.952     0.967 95.0
+     PhysLib2XGB@rtl  22.0 0.392  0.324 0.161   0.953     0.976 95.0
+[14:48:09] === stage C1 start
+[14:48:24] C1 picorv32: P 0.00231 W, register-file flip-flops 1024/1601, their power 0.0005783 W (25.0%)
+[14:48:38] C1 serv: P 0.001356 W, register-file flip-flops 1173/1336, their power 0.0006594 W (48.6%)
+[14:48:52] C1 darkriscv: P 0.00094 W, register-file flip-flops 0/1688, their power 0 W (0.0%)
+[14:49:00] C1 femtorv32_quark: P 0.001341 W, register-file flip-flops 1024/1215, their power 0.000662 W (49.4%)
+[14:49:15] C1 femtorv32_electron: P 0.002208 W, register-file flip-flops 1024/1401, their power 0.0006607 W (29.9%)
+[14:49:33] C1 femtorv32_gracilis: P 0.00405 W, register-file flip-flops 1024/1509, their power 0.0006695 W (16.5%)
+[14:49:35] 
+              core  n_rf_ff  n_ff  P_label  rf_total  rf_share  P_clockgated  P_macro_excluded
+          picorv32     1024  1601 0.002310  0.000578  0.250326      0.001813          0.001732
+              serv     1173  1336 0.001356  0.000659  0.486318      0.000789          0.000697
+         darkriscv        0  1688 0.000940  0.000000  0.000000      0.000940          0.000940
+   femtorv32_quark     1024  1215 0.001341  0.000662  0.493665      0.000760          0.000679
+femtorv32_electron     1024  1401 0.002208  0.000661  0.299227      0.001628          0.001547
+femtorv32_gracilis     1024  1509 0.004050  0.000670  0.165311      0.003461          0.003380
+[14:49:35] === stage W1 start
+[14:49:36] fetched picorv32_full @ ef203c2b0a3f into /content/p27_extra/picorv32_full
+[14:49:37] fetched serv_full @ f200eb2ed7b6 into /content/p27_extra/serv_full
+[14:49:40] fetched orfs_pnr @ 58710a4b342a into /content/p27_extra/orfs_pnr
+[14:52:42] W1: mapped-netlist simulation 2.9 min; output: "readmemh(prog.hex): Not enough words in the file for the requested range [0:131071].\nSTART\n\nDhrystone Benchmark, Version 2.1 (Language: C)\n\nProgram compiled without 'register' attribute\n\nPlease give the number of runs through the benchmark: \nExecution starts, 10 runs through Dhrystone\nVCD info: dumpfile win.vcd opened for output.\n\nEND cycles 70000 trap 0\ntb.v:29: $finish called at 700010000 (1ps)\n"
+[14:57:34] W1: window 30001 cycles, 51724 bits
+[14:57:35] W1: annotated output pins all 10814/10814 (unmatched 0), flip-flops 3202, inputs 101
+[14:57:36] W1 vectorless: 0.00231 W {'Sequential': 0.00104, 'Combinational': 0.00127, 'Macro': 0.0, 'Pad': 0.0}
+[14:57:37] W1 inputs_only: 0.00262 W {'Sequential': 0.00106, 'Combinational': 0.00156, 'Macro': 0.0, 'Pad': 0.0}
+[14:57:38] W1 ffs_only: 0.001795 W {'Sequential': 0.00103, 'Combinational': 0.000765, 'Macro': 0.0, 'Pad': 0.0}
+[14:57:40] W1 inputs_ffs: 0.001837 W {'Sequential': 0.00104, 'Combinational': 0.000797, 'Macro': 0.0, 'Pad': 0.0}
+[14:57:41] W1 all_nets: 0.001651 W {'Sequential': 0.00103, 'Combinational': 0.000621, 'Macro': 0.0, 'Pad': 0.0}
+[14:57:42] 
+    setting  P_total   P_seq  P_comb  cycles  pins_annotated   ok  ratio_to_vectorless  ratio_to_all_nets
+ vectorless  0.00231 0.00104 0.00127 30001.0               0 True              1.00000            1.39915
+inputs_only  0.00262 0.00106 0.00156 30001.0               0 True              1.13420            1.58692
+   ffs_only  0.00180 0.00103 0.00076 30001.0            3202 True              0.77706            1.08722
+ inputs_ffs  0.00184 0.00104 0.00080 30001.0            3202 True              0.79524            1.11266
+   all_nets  0.00165 0.00103 0.00062 30001.0           10814 True              0.71472            1.00000
+[14:57:42] === stage R11b start
+[14:57:42] === stage R11 start
+[15:20:41] picorv32: simulation 22.8 min; tail: "DHRYSTONE PROGRAM, 2'ND STRING\n        should be:   DHRYSTONE PROGRAM, 2'ND STRING\n\nNumber_Of_Runs: 10\nUser_Time: 58521 cycles, 11322 insn\nCycles_Per_Instruction: 5.168\nDhrystones_Per_Second_Per_MHz: 170\nDMIPS_Per_MHz: 0.096\nDONE\n\nEND cycles 332218 trap 1\ntb.v:27: $finish called at 3322190000 (1ps)\n"
+[15:21:48] picorv32: unmatched register nets (first 8): ['_00009_[1]', '_00009_[2]', '_00009_[3]', '_00009_[4]']
+[15:21:48] picorv32: 332219 cycles, 1597/1601 register outputs annotated, mean register activity 0.0127
+[15:21:50] picorv32 layout=False vectorless: 0.00231 W {'Sequential': 0.00104, 'Combinational': 0.00127, 'Macro': 0.0, 'Pad': 0.0}
+[15:21:51] picorv32 layout=False workload: 0.001701 W {'Sequential': 0.000861, 'Combinational': 0.00084, 'Macro': 0.0, 'Pad': 0.0}
+[15:22:08] picorv32 layout=True vectorless: 0.0024 W {'Sequential': 0.00102, 'Combinational': 0.00138, 'Macro': 0.0, 'Pad': 0.0}
+[15:22:25] picorv32 layout=True workload: 0.001999 W {'Sequential': 0.000859, 'Combinational': 0.00114, 'Macro': 0.0, 'Pad': 0.0}
+[15:38:48] serv: simulation 16.3 min; tail: 'Preloading tb.ram from prog.hex\nVCD info: dumpfile act.vcd opened for output.\n***** Booting Zephyr OS zephyr-v1.14.1-4-gc7c2d62513fe *****\nHello World! service\n\nEND cycles 1600000\ntb.v:24: $finish called at 99200031000 (1ps)\n'
+[15:40:49] serv: unmatched register nets (first 8): []
+[15:40:49] serv: 1600000 cycles, 1336/1336 register outputs annotated, mean register activity 0.0082
+[15:40:50] serv layout=False vectorless: 0.001356 W {'Sequential': 0.000769, 'Combinational': 0.000587, 'Macro': 0.0, 'Pad': 0.0}
+[15:40:51] serv layout=False workload: 0.002419 W {'Sequential': 0.000789, 'Combinational': 0.00163, 'Macro': 0.0, 'Pad': 0.0}
+[15:41:03] serv layout=True vectorless: 0.001633 W {'Sequential': 0.000764, 'Combinational': 0.000869, 'Macro': 0.0, 'Pad': 0.0}
+[15:41:15] serv layout=True workload: 0.002175 W {'Sequential': 0.000755, 'Combinational': 0.00142, 'Macro': 0.0, 'Pad': 0.0}
+[15:41:15] === stage X1 start
+[15:47:05] 
+          direction     prior setting    variant  MALE   n
+nangate45->sky130hd    P_phys     0.0       swap 0.203 273
+nangate45->sky130hd    P_phys    0.05       swap 0.209 273
+nangate45->sky130hd    P_phys     0.2       swap 0.200 273
+nangate45->sky130hd    P_phys     0.2 swap+recal 0.206 273
+nangate45->sky130hd    P_phys in-node       swap 0.213 273
+nangate45->sky130hd P_physlib     0.0       swap 0.328 273
+nangate45->sky130hd P_physlib    0.05       swap 0.322 273
+nangate45->sky130hd P_physlib     0.2       swap 0.301 273
+nangate45->sky130hd P_physlib     0.2 swap+recal 0.249 273
+nangate45->sky130hd P_physlib in-node       swap 0.257 273
+sky130hd->nangate45    P_phys     0.0       swap 0.192 273
+sky130hd->nangate45    P_phys    0.05       swap 0.195 273
+sky130hd->nangate45    P_phys     0.2       swap 0.177 273
+sky130hd->nangate45    P_phys     0.2 swap+recal 0.160 273
+sky130hd->nangate45    P_phys in-node       swap 0.127 273
+sky130hd->nangate45 P_physlib     0.0       swap 0.243 273
+sky130hd->nangate45 P_physlib    0.05       swap 0.240 273
+sky130hd->nangate45 P_physlib     0.2       swap 0.225 273
+sky130hd->nangate45 P_physlib     0.2 swap+recal 0.181 273
+sky130hd->nangate45 P_physlib in-node       swap 0.158 273
+          direction     prior          rule  coverage  mean_factor  median_factor  min_family_coverage worst_family
+nangate45->sky130hd    P_phys    const@0.90     0.707        1.834          1.692                0.267   epfl_arith
+nangate45->sky130hd    P_phys mondsize@0.90     0.806        2.375          2.235                0.364      iscas85
+nangate45->sky130hd P_physlib    const@0.90     0.601        2.323          2.183                0.150    opencores
+nangate45->sky130hd P_physlib mondsize@0.90     0.747        3.073          3.070                0.417    opencores
+sky130hd->nangate45    P_phys    const@0.90     1.000        2.533          2.514                1.000   epfl_arith
+sky130hd->nangate45    P_phys mondsize@0.90     1.000        4.469          3.572                1.000   epfl_arith
+sky130hd->nangate45 P_physlib    const@0.90     0.993        4.704          4.885                0.939      iscas85
+sky130hd->nangate45 P_physlib mondsize@0.90     0.989        6.557          4.974                0.909      iscas85
+[15:47:05] === stage G2 start
+[16:05:11] 
+         model       lib activity  MAPE  MdAPE  MALE  R2_log  Spearman  n
+ GNN-GIN-tuned nangate45     0.05 0.207  0.168 0.108   0.168     0.943  6
+ GNN-GIN-tuned nangate45      0.2 0.355  0.335 0.209  -0.446     0.943  6
+ GNN-GIN-tuned  sky130hd     0.05 0.167  0.091 0.091   0.551     1.000  6
+ GNN-GIN-tuned  sky130hd      0.1 0.255  0.141 0.163   0.187     0.943  6
+ GNN-GIN-tuned  sky130hd      0.2 0.329  0.225 0.228   0.085     1.000  6
+GNN-SAGE-tuned nangate45     0.05 0.190  0.153 0.099   0.232     0.829  6
+GNN-SAGE-tuned nangate45      0.2 0.261  0.223 0.153  -0.015     0.771  6
+GNN-SAGE-tuned  sky130hd     0.05 0.226  0.112 0.134   0.034     0.714  6
+GNN-SAGE-tuned  sky130hd      0.1 0.271  0.164 0.170   0.157     0.943  6
+GNN-SAGE-tuned  sky130hd      0.2 0.312  0.179 0.185   0.462     1.000  6
+[16:05:11] === stage G1 start
+[16:36:54] 
+                                                     model  MALE  MALE_sd  MdAPE  Spearman
+                  A0 PhysiPower-GNN as reported (v1.4 run) 0.152    0.009  0.302     0.971
+        A1 PhysiPower-GNN rerun (SAGE48, base, 250 epochs) 0.135    0.018  0.227     0.976
+                        A2 + early stopping (SAGE48, base) 0.106    0.015  0.194     0.987
+                             A3 + 64 hidden (SAGE64, base) 0.105    0.006  0.197     0.987
+      A4 + structural features (SAGE64) = GNN-SAGE (tuned) 0.110    0.007  0.221     0.987
+               A5 GIN64, structural, no pooling correction 0.110    0.010  0.223     0.987
+A6 GIN64, structural, pooling correction = GNN-GIN (tuned) 0.104    0.005  0.200     0.987
+                            key     family  n_gates  nodes  edges  sec_per_step  peak_gpu_mb device      gpu
+          nangate45__itc99__b18      itc99   143108 143108 223658         0.028      395.354   cuda Tesla T4
+     nangate45__epfl_arith__div epfl_arith   101603 101603 154470         0.018      287.700   cuda Tesla T4
+ nangate45__epfl_ctrl__mem_ctrl  epfl_ctrl    82265  82265 116398         0.014      237.239   cuda Tesla T4
+    nangate45__epfl_arith__log2 epfl_arith    54467  54467  84535         0.010      165.078   cuda Tesla T4
+nangate45__opencores__wb_conmax  opencores    52328  52328  89905         0.009      160.779   cuda Tesla T4

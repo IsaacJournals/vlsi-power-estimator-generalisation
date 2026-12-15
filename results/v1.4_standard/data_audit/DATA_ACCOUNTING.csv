@@ -1,0 +1,13 @@
+lib,family,listed,labelled_ok,deferred_size,failed,ff_mismatch,structural_duplicates_removed,qc_excluded,final_n
+nangate45,epfl_arith,10,9,1,0,0,0,1,8
+nangate45,epfl_ctrl,10,10,0,0,0,0,0,10
+nangate45,iscas85,11,11,0,0,0,0,0,11
+nangate45,iscas89,28,27,0,0,1,0,0,27
+nangate45,itc99,21,19,0,2,0,0,0,19
+nangate45,opencores,23,22,0,1,0,0,2,20
+sky130hd,epfl_arith,10,9,1,0,0,0,4,5
+sky130hd,epfl_ctrl,10,10,0,0,0,0,1,9
+sky130hd,iscas85,11,11,0,0,0,0,0,11
+sky130hd,iscas89,28,27,0,0,1,0,0,27
+sky130hd,itc99,21,19,0,2,0,0,0,19
+sky130hd,opencores,23,22,0,1,0,0,0,22

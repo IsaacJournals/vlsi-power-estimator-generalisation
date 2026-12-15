@@ -1,0 +1,4 @@
+tag,lib,act,n_train,epochs_run,sec_per_epoch_median,peak_gpu_mb,device
+GNN-SAGE-tuned__nangate45__0.2,nangate45,0.2,95,10,0.20353400707244873,702.2041015625,cuda
+GNN-SAGE-tuned__nangate45__0.2,nangate45,0.2,95,25,0.19049954414367676,623.59814453125,cuda
+GNN-SAGE-tuned__nangate45__0.2,nangate45,0.2,95,15,0.18657469749450684,597.953125,cuda

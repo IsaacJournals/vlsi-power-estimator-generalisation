@@ -1,0 +1,6 @@
+key,family,n_gates,nodes,edges,sec_per_step,peak_gpu_mb,device,gpu
+nangate45__itc99__b18,itc99,143108,143108,223658,0.028021574020385742,395.3544921875,cuda,Tesla T4
+nangate45__epfl_arith__div,epfl_arith,101603,101603,154470,0.01758260726928711,287.7001953125,cuda,Tesla T4
+nangate45__epfl_ctrl__mem_ctrl,epfl_ctrl,82265,82265,116398,0.014171171188354491,237.23876953125,cuda,Tesla T4
+nangate45__epfl_arith__log2,epfl_arith,54467,54467,84535,0.009794187545776368,165.078125,cuda,Tesla T4
+nangate45__opencores__wb_conmax,opencores,52328,52328,89905,0.009445858001708985,160.77880859375,cuda,Tesla T4

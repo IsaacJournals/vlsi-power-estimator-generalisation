@@ -1,0 +1,13 @@
+key,lib,family,name,status,n_pre_cells,n_ff,t_pre,t_map,t_sta,seconds,msg
+nangate45__riscv_heldout__picorv32,nangate45,riscv_heldout,picorv32,ok,9664,1601,3.4,6.5,3.8,13.7,
+sky130hd__riscv_heldout__picorv32,sky130hd,riscv_heldout,picorv32,ok,9664,1601,0.1,7.2,3.9,11.3,
+nangate45__riscv_heldout__serv,nangate45,riscv_heldout,serv,ok,5218,1336,15.6,5.2,2.4,23.3,
+sky130hd__riscv_heldout__serv,sky130hd,riscv_heldout,serv,ok,5218,1336,0.0,4.8,3.2,8.2,
+nangate45__riscv_heldout__darkriscv,nangate45,riscv_heldout,darkriscv,ok,8475,1688,2.0,11.6,5.7,19.4,
+sky130hd__riscv_heldout__darkriscv,sky130hd,riscv_heldout,darkriscv,ok,8475,1688,0.1,9.6,4.6,14.4,
+nangate45__riscv_heldout__femtorv32_quark,nangate45,riscv_heldout,femtorv32_quark,ok,5741,1215,1.3,7.3,3.2,11.7,
+sky130hd__riscv_heldout__femtorv32_quark,sky130hd,riscv_heldout,femtorv32_quark,ok,5741,1215,0.0,6.4,3.2,9.7,
+nangate45__riscv_heldout__femtorv32_electron,nangate45,riscv_heldout,femtorv32_electron,ok,14737,1401,3.1,9.3,5.3,17.9,
+sky130hd__riscv_heldout__femtorv32_electron,sky130hd,riscv_heldout,femtorv32_electron,ok,14737,1401,0.1,8.2,5.3,13.7,
+nangate45__riscv_heldout__femtorv32_gracilis,nangate45,riscv_heldout,femtorv32_gracilis,ok,16365,1509,3.7,11.8,6.0,21.7,
+sky130hd__riscv_heldout__femtorv32_gracilis,sky130hd,riscv_heldout,femtorv32_gracilis,ok,16365,1509,0.1,12.3,6.0,18.6,

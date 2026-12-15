@@ -1,0 +1,83 @@
+{
+ "key": "nangate45__opencores__mem_ctrl",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "mem_ctrl",
+ "status": "ok",
+ "msg": "",
+ "top": "mc_top",
+ "n_pre_cells": 16034,
+ "t_pre": 14.0,
+ "n_ff": 1069,
+ "ff_expected": null,
+ "t_map": 6.7,
+ "clock_port": "clk_i",
+ "clock_ports": [
+  "clk_i",
+  "mc_clk_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00053,
+    "switching": 1.84e-05,
+    "leakage": 8.46e-05,
+    "total": 0.000633
+   },
+   "Combinational": {
+    "internal": 4.38e-05,
+    "switching": 3.37e-05,
+    "leakage": 0.000106,
+    "total": 0.000183
+   },
+   "Total": {
+    "internal": 0.000574,
+    "switching": 5.21e-05,
+    "leakage": 0.00019,
+    "total": 0.000816
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000587,
+    "switching": 3.69e-05,
+    "leakage": 8.46e-05,
+    "total": 0.000708
+   },
+   "Combinational": {
+    "internal": 8.75e-05,
+    "switching": 6.74e-05,
+    "leakage": 0.000106,
+    "total": 0.000261
+   },
+   "Total": {
+    "internal": 0.000674,
+    "switching": 0.000104,
+    "leakage": 0.00019,
+    "total": 0.000969
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000701,
+    "switching": 7.37e-05,
+    "leakage": 8.46e-05,
+    "total": 0.000859
+   },
+   "Combinational": {
+    "internal": 0.000175,
+    "switching": 0.000135,
+    "leakage": 0.000106,
+    "total": 0.000416
+   },
+   "Total": {
+    "internal": 0.000876,
+    "switching": 0.000209,
+    "leakage": 0.00019,
+    "total": 0.00127
+   }
+  }
+ },
+ "t_sta": 5.5,
+ "seconds": 26.3
+}

@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__opencores__systemcaes",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "systemcaes",
+ "status": "ok",
+ "msg": "",
+ "top": "aes",
+ "n_pre_cells": 8620,
+ "t_pre": 3.5,
+ "n_ff": 669,
+ "ff_expected": null,
+ "t_map": 6.9,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000338,
+    "switching": 1.52e-05,
+    "leakage": 5.29e-05,
+    "total": 0.000406
+   },
+   "Combinational": {
+    "internal": 0.000156,
+    "switching": 0.0001,
+    "leakage": 0.000142,
+    "total": 0.000397
+   },
+   "Total": {
+    "internal": 0.000493,
+    "switching": 0.000115,
+    "leakage": 0.000194,
+    "total": 0.000803
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00039,
+    "switching": 3.05e-05,
+    "leakage": 5.29e-05,
+    "total": 0.000473
+   },
+   "Combinational": {
+    "internal": 0.000311,
+    "switching": 0.0002,
+    "leakage": 0.000142,
+    "total": 0.000653
+   },
+   "Total": {
+    "internal": 0.000701,
+    "switching": 0.000231,
+    "leakage": 0.000194,
+    "total": 0.00113
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000494,
+    "switching": 6.1e-05,
+    "leakage": 5.29e-05,
+    "total": 0.000608
+   },
+   "Combinational": {
+    "internal": 0.000622,
+    "switching": 0.000401,
+    "leakage": 0.000142,
+    "total": 0.00116
+   },
+   "Total": {
+    "internal": 0.00112,
+    "switching": 0.000462,
+    "leakage": 0.000194,
+    "total": 0.00177
+   }
+  }
+ },
+ "t_sta": 5.3,
+ "seconds": 15.9
+}

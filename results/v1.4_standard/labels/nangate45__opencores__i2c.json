@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__opencores__i2c",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "i2c",
+ "status": "ok",
+ "msg": "",
+ "top": "i2c_master_top",
+ "n_pre_cells": 1135,
+ "t_pre": 0.9,
+ "n_ff": 128,
+ "ff_expected": null,
+ "t_map": 1.7,
+ "clock_port": "wb_clk_i",
+ "clock_ports": [
+  "wb_clk_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 7.86e-05,
+    "switching": 1.26e-06,
+    "leakage": 1.01e-05,
+    "total": 9e-05
+   },
+   "Combinational": {
+    "internal": 5.26e-06,
+    "switching": 6.43e-06,
+    "leakage": 1.58e-05,
+    "total": 2.75e-05
+   },
+   "Total": {
+    "internal": 8.39e-05,
+    "switching": 7.68e-06,
+    "leakage": 2.59e-05,
+    "total": 0.000117
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 8.31e-05,
+    "switching": 2.51e-06,
+    "leakage": 1.01e-05,
+    "total": 9.58e-05
+   },
+   "Combinational": {
+    "internal": 1.05e-05,
+    "switching": 1.29e-05,
+    "leakage": 1.58e-05,
+    "total": 3.92e-05
+   },
+   "Total": {
+    "internal": 9.37e-05,
+    "switching": 1.54e-05,
+    "leakage": 2.59e-05,
+    "total": 0.000135
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 9.22e-05,
+    "switching": 5.02e-06,
+    "leakage": 1.01e-05,
+    "total": 0.000107
+   },
+   "Combinational": {
+    "internal": 2.1e-05,
+    "switching": 2.57e-05,
+    "leakage": 1.58e-05,
+    "total": 6.25e-05
+   },
+   "Total": {
+    "internal": 0.000113,
+    "switching": 3.07e-05,
+    "leakage": 2.59e-05,
+    "total": 0.00017
+   }
+  }
+ },
+ "t_sta": 2.7,
+ "seconds": 5.4
+}

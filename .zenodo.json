@@ -1,0 +1,11 @@
+{
+  "title": "Generalisation of machine learning power estimators for digital circuits: code and result tables",
+  "upload_type": "software",
+  "description": "Code, power labels, features, predictions and result tables for the paper 'Generalisation of Machine Learning Power Estimators for Digital Circuits on Unseen Designs and Real Processor Cores' (E. Poovannan and R. Augustian Isaac). Open flow (Yosys, ABC, OpenSTA, OpenROAD), leave-one-family-out evaluation on 95 benchmark circuits, six held-out RISC-V cores, conformal upper bounds and workload labels.",
+  "creators": [
+    {"name": "Poovannan, E."},
+    {"name": "Augustian Isaac, R.", "affiliation": "Saveetha Engineering College, Chennai, India", "orcid": "0009-0004-6479-6885"}
+  ],
+  "license": "MIT",
+  "keywords": ["power estimation", "machine learning", "digital circuits", "VLSI", "graph neural networks", "conformal prediction", "OpenSTA", "OpenROAD"]
+}

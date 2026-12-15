@@ -1,0 +1,71 @@
+[08:16:03] P27 REVISION v1.6 stages=['R31', 'R12', 'R22', 'R13', 'R11', 'R21'] account=<run account>
+[08:16:04] === stage R31 start
+[08:19:29] 
+             model               rule  coverage  mean_factor  median_factor  min_family_coverage_n8 worst_family  n_rows  n_circuits
+    PhysLibXGB@rtl         const@0.90  0.884211     2.329702       2.124742                0.550000    opencores     285          95
+    PhysLibXGB@rtl          fixed+30%  0.729825     1.300000       1.300000                0.450000    opencores     285          95
+    PhysLibXGB@rtl          fixed+50%  0.814035     1.500000       1.500000                0.550000    opencores     285          95
+    PhysLibXGB@rtl      mondsize@0.90  0.954386     3.136637       3.027233                0.833333    opencores     285          95
+    PhysLibXGB@rtl mondsize_famw@0.90  0.891228     2.403959       2.166726                0.583333    opencores     285          95
+PhysLibXGB@rtl+seq         const@0.90  0.940351     2.177430       1.884455                0.750000   epfl_arith     285          95
+PhysLibXGB@rtl+seq          fixed+30%  0.680702     1.300000       1.300000                0.350877        itc99     285          95
+PhysLibXGB@rtl+seq          fixed+50%  0.845614     1.500000       1.500000                0.700000    opencores     285          95
+PhysLibXGB@rtl+seq      mondsize@0.90  0.985965     2.797386       3.009924                0.833333   epfl_arith     285          95
+PhysLibXGB@rtl+seq mondsize_famw@0.90  0.922807     2.264382       1.986906                0.750000    opencores     285          95
+        Ensemble-E         const@0.90  0.922807     1.805529       1.771793                0.750000   epfl_arith     285          95
+        Ensemble-E          fixed+30%  0.642105     1.300000       1.300000                0.350000    opencores     285          95
+        Ensemble-E          fixed+50%  0.821053     1.500000       1.500000                0.578947        itc99     285          95
+        Ensemble-E      mondsize@0.90  0.964912     2.476128       2.035581                0.750000   epfl_arith     285          95
+        Ensemble-E mondsize_famw@0.90  0.936842     2.067540       2.019153                0.708333   epfl_arith     285          95
+       NNLS-energy         const@0.90  0.926316     2.129224       2.086266                0.750000   epfl_arith     285          95
+       NNLS-energy          fixed+30%  0.673684     1.300000       1.300000                0.250000   epfl_arith     285          95
+       NNLS-energy          fixed+50%  0.747368     1.500000       1.500000                0.375000   epfl_arith     285          95
+       NNLS-energy      mondsize@0.90  0.978947     2.748719       2.362243                0.875000   epfl_arith     285          95
+       NNLS-energy mondsize_famw@0.90  0.936842     2.241945       2.220825                0.850000    opencores     285          95
+[08:19:29] === stage R12 start
+[08:19:31] liberty v2 nangate45: {"$_AND_": {"cin": "9.46e-16", "clkcap": "0", "leak": "2.51e-08", "e_int": "3.03e-15", "e_clk": "0", "vdd": "1.1"}, "$_OR_": {"cin": "9.44e-16", "clkcap": "0", "leak": "2.27e-08", "e_int": "2.95e-15", "e_clk": "0", "vdd": "1.1"}, "$_XOR_": {"cin": "2.32e-15", "clkcap": "0", "leak": "3.62e-08", "e_int": "3.34e-15", "e_clk": "0", "vdd": "1.1"}, "$_NAND_": {"cin": "1.63e-15", "clkcap": "0", "leak": "1.74e-08", "e_int": "1.91e-15", "e_clk": "0", "vdd": "1.1"}, "$_NOR_": {"cin": "1.68e-15", "clkcap": "0", "leak": "2.12e-08", "e_int": "1.88e-15", "e_clk": "0", "vdd": "1.1"}, "$_XNOR_": {"cin": "2.4e-15", "clkcap": "0", "leak": "3.64e-08", "e_int": "3.31e-15", "e_clk": "0", "vdd": "1.1"}, "$_ANDNOT_": {"cin": "9.46e-16", "clkcap": "0", "leak": "2.51e-08", "e_int": "3.03e-15", "e_clk": "0", "vdd": "1.1"}, "$_ORNOT_": {"cin": "9.44e-16", "clkcap": "0", "leak": "2.27e-08", "e_int": "2.95e-15", "e_clk": "0", "vdd": "1.1"}, "$_NOT_": {"cin": "1.7e-15", "clkcap": "0", "leak": "1.44e-08", "e_int": "1.59e-15", "e_clk": "0", "vdd": "1.1"}, "$_MUX_": {"cin": "1.27e-15", "clkcap": "0", "leak": "3.59e-08", "e_int": "3.74e-15", "e_clk": "0", "vdd": "1.1"}, "FF": {"cin": "1.14e-15", "clkcap": "9.5e-16", "leak": "7.91e-08", "e_int": "4.54e-15", "e_clk": "2.21e-14", "vdd": "1.1"}}
+[08:21:00] 
+               model     MALE    MdAPE     MAPE
+ PhysLib2XGB@rtl+seq 0.113191 0.223602 0.276263
+          Ensemble-E 0.123807 0.242537 0.266094
+  PhysLibXGB@rtl+seq 0.130462 0.251342 0.298483
+         PhysXGB@rtl 0.133841 0.269664 0.320244
+         NNLS-energy 0.135744 0.195998 0.281397
+   PhysiPower-Hybrid 0.142377 0.243881 0.308250
+            XGB@post 0.144734 0.240818 0.371506
+           PriorOnly 0.148778 0.269160 0.435129
+        NNLS+XGB@rtl 0.149882 0.298799 0.386352
+PhysiPower-GNN@graph 0.152177 0.302040 0.310280
+             RF@post 0.155515 0.255217 0.453789
+      PhysLibXGB@rtl 0.157095 0.306771 0.375956
+[08:21:00] === stage R22 start
+[08:21:52] === stage R13 start
+[08:23:03] 
+      lib                                          key  n_ff  rf_ff  label_seq_share  label_over_physprior  seq_ratio_true_pred
+nangate45           nangate45__riscv_heldout__picorv32  1601   1034            0.450                 1.673                1.411
+nangate45               nangate45__riscv_heldout__serv  1336   1178            0.565                 1.380                1.045
+nangate45          nangate45__riscv_heldout__darkriscv  1688   1034            0.360                 2.380                1.782
+nangate45    nangate45__riscv_heldout__femtorv32_quark  1215   1024            0.589                 1.369                0.971
+nangate45 nangate45__riscv_heldout__femtorv32_electron  1401   1024            0.420                 1.437                1.210
+nangate45 nangate45__riscv_heldout__femtorv32_gracilis  1509   1024            0.252                 2.403                2.121
+ sky130hd            sky130hd__riscv_heldout__picorv32  1601   1034            0.795                 1.160                0.859
+ sky130hd                sky130hd__riscv_heldout__serv  1336   1178            0.870                 1.080                0.965
+ sky130hd           sky130hd__riscv_heldout__darkriscv  1688   1034            0.638                 1.522                1.053
+ sky130hd     sky130hd__riscv_heldout__femtorv32_quark  1215   1024            0.775                 1.214                0.762
+ sky130hd  sky130hd__riscv_heldout__femtorv32_electron  1401   1024            0.263                 3.206                1.987
+ sky130hd  sky130hd__riscv_heldout__femtorv32_gracilis  1509   1024            0.188                 4.511                2.739
+[08:23:03] === stage R11 start
+[08:23:05] fetched picorv32_full @ ef203c2b0a3f
+[08:23:07] fetched serv_full @ f200eb2ed7b6
+[08:23:09] Traceback (most recent call last):
+  File "/content/P27_revision_v1.6.py", line 54, in run
+    r = fn(*a, **k)
+  File "/content/P27_revision_v1.6.py", line 878, in r11
+    fetch_extra()
+    ~~~~~~~~~~~^^
+  File "/content/P27_revision_v1.6.py", line 795, in fetch_extra
+    assert p27.run(f"git sparse-checkout set --no-cone {' '.join('/' + p for p in paths)} && git checkout -q {commit}", dst, 1800)[0] == 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+[08:23:09] === stage R21 start

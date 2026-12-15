@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__riscv_heldout__femtorv32_electron",
+ "lib": "nangate45",
+ "family": "riscv_heldout",
+ "name": "femtorv32_electron",
+ "status": "ok",
+ "msg": "",
+ "top": "FemtoRV32",
+ "n_pre_cells": 14737,
+ "t_pre": 3.1,
+ "n_ff": 1401,
+ "ff_expected": null,
+ "t_map": 9.3,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000621,
+    "switching": 4.97e-05,
+    "leakage": 0.000111,
+    "total": 0.000781
+   },
+   "Combinational": {
+    "internal": 0.000249,
+    "switching": 0.000212,
+    "leakage": 0.000356,
+    "total": 0.000817
+   },
+   "Total": {
+    "internal": 0.00087,
+    "switching": 0.000262,
+    "leakage": 0.000467,
+    "total": 0.0016
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000718,
+    "switching": 9.94e-05,
+    "leakage": 0.000111,
+    "total": 0.000928
+   },
+   "Combinational": {
+    "internal": 0.000498,
+    "switching": 0.000424,
+    "leakage": 0.000356,
+    "total": 0.00128
+   },
+   "Total": {
+    "internal": 0.00122,
+    "switching": 0.000523,
+    "leakage": 0.000467,
+    "total": 0.00221
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000913,
+    "switching": 0.000199,
+    "leakage": 0.000111,
+    "total": 0.00122
+   },
+   "Combinational": {
+    "internal": 0.000997,
+    "switching": 0.000848,
+    "leakage": 0.000356,
+    "total": 0.0022
+   },
+   "Total": {
+    "internal": 0.00191,
+    "switching": 0.00105,
+    "leakage": 0.000467,
+    "total": 0.00342
+   }
+  }
+ },
+ "t_sta": 5.3,
+ "seconds": 17.9
+}

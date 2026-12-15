@@ -1,0 +1,84 @@
+{
+ "key": "sky130hd__opencores__ethernet",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "ethernet",
+ "status": "ok",
+ "msg": "",
+ "top": "eth_top",
+ "n_pre_cells": 31327,
+ "t_pre": 0.4,
+ "n_ff": 10544,
+ "ff_expected": null,
+ "t_map": 43.4,
+ "clock_port": "wb_clk_i",
+ "clock_ports": [
+  "wb_clk_i",
+  "mrx_clk_pad_i",
+  "mtx_clk_pad_i"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.0442,
+    "switching": 0.000647,
+    "leakage": 8.9e-08,
+    "total": 0.0448
+   },
+   "Combinational": {
+    "internal": 0.00391,
+    "switching": 0.000849,
+    "leakage": 6.41e-08,
+    "total": 0.00476
+   },
+   "Total": {
+    "internal": 0.0481,
+    "switching": 0.0015,
+    "leakage": 1.53e-07,
+    "total": 0.0496
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.0454,
+    "switching": 0.00129,
+    "leakage": 8.9e-08,
+    "total": 0.0467
+   },
+   "Combinational": {
+    "internal": 0.00783,
+    "switching": 0.0017,
+    "leakage": 6.41e-08,
+    "total": 0.00953
+   },
+   "Total": {
+    "internal": 0.0532,
+    "switching": 0.00299,
+    "leakage": 1.53e-07,
+    "total": 0.0562
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0479,
+    "switching": 0.00259,
+    "leakage": 8.9e-08,
+    "total": 0.0505
+   },
+   "Combinational": {
+    "internal": 0.0157,
+    "switching": 0.0034,
+    "leakage": 6.41e-08,
+    "total": 0.0191
+   },
+   "Total": {
+    "internal": 0.0636,
+    "switching": 0.00598,
+    "leakage": 1.53e-07,
+    "total": 0.0695
+   }
+  }
+ },
+ "t_sta": 30.1,
+ "seconds": 74.2
+}

@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__iscas89__s832",
+ "lib": "sky130hd",
+ "family": "iscas89",
+ "name": "s832",
+ "status": "ok",
+ "msg": "",
+ "top": "s832",
+ "n_pre_cells": 512,
+ "t_pre": 0.7,
+ "n_ff": 5,
+ "ff_expected": 5,
+ "t_map": 4.1,
+ "clock_port": "CK",
+ "clock_ports": [
+  "CK"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 2.13e-05,
+    "switching": 3.55e-06,
+    "leakage": 4.22e-11,
+    "total": 2.48e-05
+   },
+   "Combinational": {
+    "internal": 7.71e-06,
+    "switching": 7.05e-06,
+    "leakage": 2.43e-10,
+    "total": 1.48e-05
+   },
+   "Total": {
+    "internal": 2.9e-05,
+    "switching": 1.06e-05,
+    "leakage": 2.86e-10,
+    "total": 3.96e-05
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 2.22e-05,
+    "switching": 7.1e-06,
+    "leakage": 4.22e-11,
+    "total": 2.93e-05
+   },
+   "Combinational": {
+    "internal": 1.54e-05,
+    "switching": 1.41e-05,
+    "leakage": 2.43e-10,
+    "total": 2.95e-05
+   },
+   "Total": {
+    "internal": 3.77e-05,
+    "switching": 2.12e-05,
+    "leakage": 2.86e-10,
+    "total": 5.89e-05
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 2.41e-05,
+    "switching": 1.42e-05,
+    "leakage": 4.22e-11,
+    "total": 3.83e-05
+   },
+   "Combinational": {
+    "internal": 3.08e-05,
+    "switching": 2.82e-05,
+    "leakage": 2.43e-10,
+    "total": 5.9e-05
+   },
+   "Total": {
+    "internal": 5.49e-05,
+    "switching": 4.24e-05,
+    "leakage": 2.86e-10,
+    "total": 9.73e-05
+   }
+  }
+ },
+ "t_sta": 3.1,
+ "seconds": 7.9
+}

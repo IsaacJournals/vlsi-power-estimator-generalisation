@@ -1,0 +1,14 @@
+{
+ "key": "nangate45__iscas89__s1196",
+ "lib": "nangate45",
+ "family": "iscas89",
+ "name": "s1196",
+ "status": "ff_mismatch",
+ "msg": "0 flip-flops after pre-synthesis, header says 18",
+ "top": "s1196",
+ "n_pre_cells": 540,
+ "t_pre": 1.3,
+ "n_ff": 0,
+ "ff_expected": 18,
+ "seconds": 1.3
+}

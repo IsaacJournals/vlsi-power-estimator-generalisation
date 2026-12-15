@@ -1,0 +1,17 @@
+lib,feature,spearman_with_log_ratio,n
+nangate45,ff_frac,-0.7142857142857143,6
+nangate45,rf_ff_frac,-0.7714285714285715,6
+nangate45,ff_fanout_mean,0.7714285714285715,6
+nangate45,label_seq_share,-0.942857142857143,6
+nangate45,prior_ff_share_char,-0.7142857142857143,6
+nangate45,label_over_physprior,1.0,6
+nangate45,label_over_libprior,0.7714285714285715,6
+nangate45,n_gates,0.7142857142857143,6
+sky130hd,ff_frac,-0.7142857142857143,6
+sky130hd,rf_ff_frac,-0.2571428571428572,6
+sky130hd,ff_fanout_mean,0.2571428571428572,6
+sky130hd,label_seq_share,-0.7714285714285715,6
+sky130hd,prior_ff_share_char,-0.7142857142857143,6
+sky130hd,label_over_physprior,0.7714285714285715,6
+sky130hd,label_over_libprior,0.942857142857143,6
+sky130hd,n_gates,0.7142857142857143,6

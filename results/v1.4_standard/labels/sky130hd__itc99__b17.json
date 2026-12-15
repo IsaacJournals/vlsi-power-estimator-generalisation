@@ -1,0 +1,77 @@
+{
+ "key": "sky130hd__itc99__b17",
+ "lib": "sky130hd",
+ "family": "itc99",
+ "name": "b17",
+ "status": "ok",
+ "msg": "",
+ "top": "b17",
+ "n_pre_cells": 49633,
+ "t_pre": 0.4,
+ "t_map": 13.1,
+ "clock_port": "CK",
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00575,
+    "switching": 0.000495,
+    "leakage": 1.11e-08,
+    "total": 0.00624
+   },
+   "Combinational": {
+    "internal": 0.0018,
+    "switching": 0.00237,
+    "leakage": 2.29e-08,
+    "total": 0.00417
+   },
+   "Total": {
+    "internal": 0.00755,
+    "switching": 0.00287,
+    "leakage": 3.4e-08,
+    "total": 0.0104
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00614,
+    "switching": 0.000989,
+    "leakage": 1.11e-08,
+    "total": 0.00713
+   },
+   "Combinational": {
+    "internal": 0.0036,
+    "switching": 0.00474,
+    "leakage": 2.29e-08,
+    "total": 0.00834
+   },
+   "Total": {
+    "internal": 0.00974,
+    "switching": 0.00573,
+    "leakage": 3.4e-08,
+    "total": 0.0155
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00691,
+    "switching": 0.00198,
+    "leakage": 1.11e-08,
+    "total": 0.00889
+   },
+   "Combinational": {
+    "internal": 0.0072,
+    "switching": 0.00949,
+    "leakage": 2.29e-08,
+    "total": 0.0167
+   },
+   "Total": {
+    "internal": 0.0141,
+    "switching": 0.0115,
+    "leakage": 3.4e-08,
+    "total": 0.0256
+   }
+  }
+ },
+ "t_sta": 7.4,
+ "seconds": 21.0
+}

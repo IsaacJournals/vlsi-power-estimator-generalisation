@@ -1,0 +1,12 @@
+{
+ "key": "sky130hd__epfl_arith__hyp",
+ "lib": "sky130hd",
+ "family": "epfl_arith",
+ "name": "hyp",
+ "status": "deferred_size",
+ "msg": "420512 gates > cap 30000",
+ "top": "top",
+ "n_pre_cells": 420512,
+ "t_pre": 6.4,
+ "seconds": 6.4
+}

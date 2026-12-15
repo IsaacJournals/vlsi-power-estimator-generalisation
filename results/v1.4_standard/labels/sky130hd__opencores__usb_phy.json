@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__opencores__usb_phy",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "usb_phy",
+ "status": "ok",
+ "msg": "",
+ "top": "usb_phy",
+ "n_pre_cells": 507,
+ "t_pre": 0.0,
+ "n_ff": 98,
+ "ff_expected": null,
+ "t_map": 2.0,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000411,
+    "switching": 7.38e-06,
+    "leakage": 8.27e-10,
+    "total": 0.000419
+   },
+   "Combinational": {
+    "internal": 1.13e-05,
+    "switching": 8.22e-06,
+    "leakage": 5.22e-10,
+    "total": 1.95e-05
+   },
+   "Total": {
+    "internal": 0.000423,
+    "switching": 1.56e-05,
+    "leakage": 1.35e-09,
+    "total": 0.000438
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000424,
+    "switching": 1.48e-05,
+    "leakage": 8.27e-10,
+    "total": 0.000439
+   },
+   "Combinational": {
+    "internal": 2.26e-05,
+    "switching": 1.64e-05,
+    "leakage": 5.22e-10,
+    "total": 3.9e-05
+   },
+   "Total": {
+    "internal": 0.000447,
+    "switching": 3.12e-05,
+    "leakage": 1.35e-09,
+    "total": 0.000478
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000449,
+    "switching": 2.95e-05,
+    "leakage": 8.27e-10,
+    "total": 0.000478
+   },
+   "Combinational": {
+    "internal": 4.52e-05,
+    "switching": 3.29e-05,
+    "leakage": 5.22e-10,
+    "total": 7.81e-05
+   },
+   "Total": {
+    "internal": 0.000494,
+    "switching": 6.24e-05,
+    "leakage": 1.35e-09,
+    "total": 0.000556
+   }
+  }
+ },
+ "t_sta": 1.8,
+ "seconds": 3.9
+}

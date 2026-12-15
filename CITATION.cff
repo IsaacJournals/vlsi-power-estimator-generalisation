@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these result tables, please cite the paper and this release."
+title: "Generalisation of machine learning power estimators for digital circuits: code and result tables"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/IsaacJournals/vlsi-power-estimator-generalisation"
+authors:
+  - family-names: Poovannan
+    given-names: E.
+  - family-names: Augustian Isaac
+    given-names: R.
+    affiliation: "Saveetha Engineering College, Chennai, India"
+    orcid: "https://orcid.org/0009-0004-6479-6885"

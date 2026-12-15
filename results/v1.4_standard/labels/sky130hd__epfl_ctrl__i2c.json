@@ -1,0 +1,77 @@
+{
+ "key": "sky130hd__epfl_ctrl__i2c",
+ "lib": "sky130hd",
+ "family": "epfl_ctrl",
+ "name": "i2c",
+ "status": "ok",
+ "msg": "",
+ "top": "i2c",
+ "n_pre_cells": 2176,
+ "t_pre": 0.0,
+ "t_map": 2.6,
+ "clock_port": null,
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 2.25e-05,
+    "switching": 1.67e-05,
+    "leakage": 1.12e-09,
+    "total": 3.92e-05
+   },
+   "Total": {
+    "internal": 2.25e-05,
+    "switching": 1.67e-05,
+    "leakage": 1.12e-09,
+    "total": 3.92e-05
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 4.51e-05,
+    "switching": 3.34e-05,
+    "leakage": 1.12e-09,
+    "total": 7.85e-05
+   },
+   "Total": {
+    "internal": 4.51e-05,
+    "switching": 3.34e-05,
+    "leakage": 1.12e-09,
+    "total": 7.85e-05
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 9.01e-05,
+    "switching": 6.68e-05,
+    "leakage": 1.12e-09,
+    "total": 0.000157
+   },
+   "Total": {
+    "internal": 9.01e-05,
+    "switching": 6.68e-05,
+    "leakage": 1.12e-09,
+    "total": 0.000157
+   }
+  }
+ },
+ "t_sta": 2.3,
+ "seconds": 5.0
+}

@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__opencores__tv80",
+ "lib": "sky130hd",
+ "family": "opencores",
+ "name": "tv80",
+ "status": "ok",
+ "msg": "",
+ "top": "tv80s",
+ "n_pre_cells": 8383,
+ "t_pre": 0.2,
+ "n_ff": 359,
+ "ff_expected": null,
+ "t_map": 9.1,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00152,
+    "switching": 7.13e-05,
+    "leakage": 3.03e-09,
+    "total": 0.00159
+   },
+   "Combinational": {
+    "internal": 0.000283,
+    "switching": 0.000299,
+    "leakage": 7.52e-09,
+    "total": 0.000582
+   },
+   "Total": {
+    "internal": 0.0018,
+    "switching": 0.000371,
+    "leakage": 1.06e-08,
+    "total": 0.00217
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00158,
+    "switching": 0.000143,
+    "leakage": 3.03e-09,
+    "total": 0.00172
+   },
+   "Combinational": {
+    "internal": 0.000565,
+    "switching": 0.000598,
+    "leakage": 7.52e-09,
+    "total": 0.00116
+   },
+   "Total": {
+    "internal": 0.00214,
+    "switching": 0.000741,
+    "leakage": 1.06e-08,
+    "total": 0.00288
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00169,
+    "switching": 0.000285,
+    "leakage": 3.03e-09,
+    "total": 0.00198
+   },
+   "Combinational": {
+    "internal": 0.00113,
+    "switching": 0.0012,
+    "leakage": 7.52e-09,
+    "total": 0.00233
+   },
+   "Total": {
+    "internal": 0.00282,
+    "switching": 0.00148,
+    "leakage": 1.06e-08,
+    "total": 0.00431
+   }
+  }
+ },
+ "t_sta": 4.3,
+ "seconds": 13.7
+}

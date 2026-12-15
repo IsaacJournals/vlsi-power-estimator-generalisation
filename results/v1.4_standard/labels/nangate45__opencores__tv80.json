@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__opencores__tv80",
+ "lib": "nangate45",
+ "family": "opencores",
+ "name": "tv80",
+ "status": "ok",
+ "msg": "",
+ "top": "tv80s",
+ "n_pre_cells": 8383,
+ "t_pre": 12.4,
+ "n_ff": 359,
+ "ff_expected": null,
+ "t_map": 7.3,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000168,
+    "switching": 1.83e-05,
+    "leakage": 2.84e-05,
+    "total": 0.000214
+   },
+   "Combinational": {
+    "internal": 8.86e-05,
+    "switching": 7.84e-05,
+    "leakage": 0.000108,
+    "total": 0.000275
+   },
+   "Total": {
+    "internal": 0.000256,
+    "switching": 9.67e-05,
+    "leakage": 0.000136,
+    "total": 0.000489
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000189,
+    "switching": 3.67e-05,
+    "leakage": 2.84e-05,
+    "total": 0.000254
+   },
+   "Combinational": {
+    "internal": 0.000177,
+    "switching": 0.000157,
+    "leakage": 0.000108,
+    "total": 0.000442
+   },
+   "Total": {
+    "internal": 0.000366,
+    "switching": 0.000193,
+    "leakage": 0.000136,
+    "total": 0.000696
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000232,
+    "switching": 7.34e-05,
+    "leakage": 2.84e-05,
+    "total": 0.000334
+   },
+   "Combinational": {
+    "internal": 0.000354,
+    "switching": 0.000313,
+    "leakage": 0.000108,
+    "total": 0.000776
+   },
+   "Total": {
+    "internal": 0.000587,
+    "switching": 0.000387,
+    "leakage": 0.000136,
+    "total": 0.00111
+   }
+  }
+ },
+ "t_sta": 4.6,
+ "seconds": 24.4
+}

@@ -1,0 +1,77 @@
+{
+ "key": "sky130hd__iscas89__s15850",
+ "lib": "sky130hd",
+ "family": "iscas89",
+ "name": "s15850",
+ "status": "ok",
+ "msg": "",
+ "top": "s15850",
+ "n_pre_cells": 5349,
+ "t_pre": 0.1,
+ "t_map": 3.7,
+ "clock_port": "CK",
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00196,
+    "switching": 3.78e-05,
+    "leakage": 3.92e-09,
+    "total": 0.002
+   },
+   "Combinational": {
+    "internal": 7.81e-05,
+    "switching": 6.81e-05,
+    "leakage": 3.09e-09,
+    "total": 0.000146
+   },
+   "Total": {
+    "internal": 0.00204,
+    "switching": 0.000106,
+    "leakage": 7e-09,
+    "total": 0.00214
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00203,
+    "switching": 7.57e-05,
+    "leakage": 3.92e-09,
+    "total": 0.00211
+   },
+   "Combinational": {
+    "internal": 0.000156,
+    "switching": 0.000136,
+    "leakage": 3.09e-09,
+    "total": 0.000292
+   },
+   "Total": {
+    "internal": 0.00219,
+    "switching": 0.000212,
+    "leakage": 7e-09,
+    "total": 0.0024
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00217,
+    "switching": 0.000151,
+    "leakage": 3.92e-09,
+    "total": 0.00232
+   },
+   "Combinational": {
+    "internal": 0.000312,
+    "switching": 0.000272,
+    "leakage": 3.09e-09,
+    "total": 0.000585
+   },
+   "Total": {
+    "internal": 0.00248,
+    "switching": 0.000424,
+    "leakage": 7e-09,
+    "total": 0.00291
+   }
+  }
+ },
+ "t_sta": 1.9,
+ "seconds": 5.8
+}

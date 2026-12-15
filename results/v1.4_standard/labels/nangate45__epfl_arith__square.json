@@ -1,0 +1,77 @@
+{
+ "key": "nangate45__epfl_arith__square",
+ "lib": "nangate45",
+ "family": "epfl_arith",
+ "name": "square",
+ "status": "ok",
+ "msg": "",
+ "top": "top",
+ "n_pre_cells": 35492,
+ "t_pre": 10.9,
+ "t_map": 4.0,
+ "clock_port": null,
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 9.85e-05,
+    "switching": 0.000123,
+    "leakage": 0.000292,
+    "total": 0.000513
+   },
+   "Total": {
+    "internal": 9.85e-05,
+    "switching": 0.000123,
+    "leakage": 0.000292,
+    "total": 0.000513
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 0.000197,
+    "switching": 0.000246,
+    "leakage": 0.000292,
+    "total": 0.000734
+   },
+   "Total": {
+    "internal": 0.000197,
+    "switching": 0.000246,
+    "leakage": 0.000292,
+    "total": 0.000734
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.0,
+    "switching": 0.0,
+    "leakage": 0.0,
+    "total": 0.0
+   },
+   "Combinational": {
+    "internal": 0.000394,
+    "switching": 0.000491,
+    "leakage": 0.000292,
+    "total": 0.00118
+   },
+   "Total": {
+    "internal": 0.000394,
+    "switching": 0.000491,
+    "leakage": 0.000292,
+    "total": 0.00118
+   }
+  }
+ },
+ "t_sta": 4.3,
+ "seconds": 19.4
+}

@@ -1,0 +1,6 @@
+# Local check (src/xgb_early_stopping_check.py). The Colab notebooks install their own tools and packages.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost

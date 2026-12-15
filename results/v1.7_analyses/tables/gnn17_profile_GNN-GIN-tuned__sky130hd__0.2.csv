@@ -1,0 +1,4 @@
+tag,lib,act,n_train,epochs_run,sec_per_epoch_median,peak_gpu_mb,device
+GNN-GIN-tuned__sky130hd__0.2,sky130hd,0.2,93,10,0.29864585399627686,810.34423828125,cuda
+GNN-GIN-tuned__sky130hd__0.2,sky130hd,0.2,93,10,0.310294508934021,718.60107421875,cuda
+GNN-GIN-tuned__sky130hd__0.2,sky130hd,0.2,93,25,0.3016703128814697,819.86279296875,cuda

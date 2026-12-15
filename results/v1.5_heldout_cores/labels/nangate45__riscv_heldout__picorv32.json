@@ -1,0 +1,82 @@
+{
+ "key": "nangate45__riscv_heldout__picorv32",
+ "lib": "nangate45",
+ "family": "riscv_heldout",
+ "name": "picorv32",
+ "status": "ok",
+ "msg": "",
+ "top": "picorv32",
+ "n_pre_cells": 9664,
+ "t_pre": 3.4,
+ "n_ff": 1601,
+ "ff_expected": null,
+ "t_map": 6.5,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.000695,
+    "switching": 6.81e-05,
+    "leakage": 0.000127,
+    "total": 0.00089
+   },
+   "Combinational": {
+    "internal": 0.000437,
+    "switching": 9.7e-05,
+    "leakage": 0.000201,
+    "total": 0.000735
+   },
+   "Total": {
+    "internal": 0.00113,
+    "switching": 0.000165,
+    "leakage": 0.000328,
+    "total": 0.00162
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.000778,
+    "switching": 0.000136,
+    "leakage": 0.000127,
+    "total": 0.00104
+   },
+   "Combinational": {
+    "internal": 0.000874,
+    "switching": 0.000194,
+    "leakage": 0.000201,
+    "total": 0.00127
+   },
+   "Total": {
+    "internal": 0.00165,
+    "switching": 0.00033,
+    "leakage": 0.000328,
+    "total": 0.00231
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.000945,
+    "switching": 0.000272,
+    "leakage": 0.000127,
+    "total": 0.00134
+   },
+   "Combinational": {
+    "internal": 0.00175,
+    "switching": 0.000388,
+    "leakage": 0.000201,
+    "total": 0.00234
+   },
+   "Total": {
+    "internal": 0.00269,
+    "switching": 0.00066,
+    "leakage": 0.000328,
+    "total": 0.00368
+   }
+  }
+ },
+ "t_sta": 3.8,
+ "seconds": 13.7
+}

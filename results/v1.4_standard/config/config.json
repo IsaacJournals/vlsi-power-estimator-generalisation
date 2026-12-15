@@ -1,0 +1,48 @@
+{
+ "MODE": "STANDARD",
+ "RUN_ACCOUNT": "<run account>",
+ "DATASETS_CONFIRMED": "ISCAS'85, ISCAS'89, ITC'99, EPFL (incl. large circuits), IWLS 2005 OpenCores; Nangate45, sky130_fd_sc_hd",
+ "MODEL_VERSION": "1.4",
+ "LEAD": "PhysLibXGB@rtl",
+ "DESIGN": "v3.1",
+ "HYBRID": "PhysiPower-Hybrid",
+ "QC_MAX_RATIO": 10.0,
+ "MIN_RECAL_N": 5,
+ "SRC": "/content/drive/MyDrive/P27/src",
+ "WORK": "/content/p27_work",
+ "OUT": "/content/drive/MyDrive/P27/project_outputs_standard_v14",
+ "YOSYS": "yowasp-yosys",
+ "STA": "/content/eda/bin/sta",
+ "LIBS": {
+  "nangate45": "orfs/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+  "sky130hd": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+ },
+ "PRIMARY_LIB": "nangate45",
+ "ACTIVITIES": [
+  0.05,
+  0.1,
+  0.2
+ ],
+ "PRIMARY_ACTIVITY": 0.1,
+ "CLOCK_NS": 10.0,
+ "SIZE_CAP_GATES": 300000,
+ "STEP_TIMEOUT_S": 3600,
+ "SEEDS": [
+  11,
+  22,
+  33
+ ],
+ "MIN_GAIN": 0.1,
+ "CONF_ALPHA": 0.1,
+ "MARGINS": [
+  0.3,
+  0.5
+ ],
+ "FEWSHOT": [
+  0.0,
+  0.05,
+  0.2
+ ],
+ "GNN_EPOCHS": 250,
+ "MIN_N_SUBGROUP": 4
+}

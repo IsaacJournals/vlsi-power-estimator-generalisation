@@ -1,0 +1,82 @@
+{
+ "key": "sky130hd__riscv_heldout__femtorv32_quark",
+ "lib": "sky130hd",
+ "family": "riscv_heldout",
+ "name": "femtorv32_quark",
+ "status": "ok",
+ "msg": "",
+ "top": "FemtoRV32",
+ "n_pre_cells": 5741,
+ "t_pre": 0.0,
+ "n_ff": 1215,
+ "ff_expected": null,
+ "t_map": 6.4,
+ "clock_port": "clk",
+ "clock_ports": [
+  "clk"
+ ],
+ "power": {
+  "0.05": {
+   "Sequential": {
+    "internal": 0.00515,
+    "switching": 0.000119,
+    "leakage": 1.03e-08,
+    "total": 0.00527
+   },
+   "Combinational": {
+    "internal": 0.000462,
+    "switching": 0.000355,
+    "leakage": 1.2e-08,
+    "total": 0.000817
+   },
+   "Total": {
+    "internal": 0.00562,
+    "switching": 0.000474,
+    "leakage": 2.22e-08,
+    "total": 0.00609
+   }
+  },
+  "0.1": {
+   "Sequential": {
+    "internal": 0.00536,
+    "switching": 0.000239,
+    "leakage": 1.03e-08,
+    "total": 0.0056
+   },
+   "Combinational": {
+    "internal": 0.000923,
+    "switching": 0.00071,
+    "leakage": 1.2e-08,
+    "total": 0.00163
+   },
+   "Total": {
+    "internal": 0.00628,
+    "switching": 0.000948,
+    "leakage": 2.22e-08,
+    "total": 0.00723
+   }
+  },
+  "0.2": {
+   "Sequential": {
+    "internal": 0.00577,
+    "switching": 0.000477,
+    "leakage": 1.03e-08,
+    "total": 0.00625
+   },
+   "Combinational": {
+    "internal": 0.00185,
+    "switching": 0.00142,
+    "leakage": 1.2e-08,
+    "total": 0.00327
+   },
+   "Total": {
+    "internal": 0.00762,
+    "switching": 0.0019,
+    "leakage": 2.22e-08,
+    "total": 0.00952
+   }
+  }
+ },
+ "t_sta": 3.2,
+ "seconds": 9.7
+}
